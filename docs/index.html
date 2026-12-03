@@ -18,14 +18,14 @@
   <meta name="twitter:title" content="ModelPick — pick the right model at every step" />
   <meta name="twitter:description" content="Cost per solved task across coding, image, video, 3D, and audio. Zero dependencies, MCP-native." />
   <meta name="twitter:image" content="https://leizhidong-creator.github.io/modelpick/assets/social-preview.png" />
-  <meta name="theme-color" content="#070b10" />
+  <meta name="theme-color" content="#08080a" />
   <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate" />
   <link rel="canonical" href="https://leizhidong-creator.github.io/modelpick/" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2339c5cf'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='24' font-weight='700' text-anchor='middle' fill='%23070b10'%3EMP%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2308080a'/%3E%3Crect x='6' y='6' width='52' height='52' rx='5' fill='none' stroke='%23d6b26b' stroke-width='2'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='22' font-weight='700' text-anchor='middle' fill='%23d6b26b'%3EMP%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=0.2.2" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=0.2.3" />
 </head>
 <body class="notranslate">
   <nav class="nav">
@@ -33,17 +33,13 @@
       <a class="brand" href="#"><span class="logo">MP</span> ModelPick</a>
       <div class="nav-links">
         <a href="start.html">Start</a>
-        <a href="#run">Run</a>
-        <a href="install.html">Install</a>
         <a href="#why">Why</a>
         <a href="#coverage">Coverage</a>
         <a href="#agents">Agents</a>
-        <a href="#benchmark">Benchmark</a>
-        <a href="test-form.html">Tests</a>
-        <a href="eval.html">Eval</a>
+        <a href="#benchmark">Evidence</a>
         <a href="#extend">Extend</a>
-        <a href="#video">Video</a>
-        <a class="nav-cta" href="https://github.com/Leizhidong-creator/modelpick">GitHub ↗</a>
+        <a href="install.html">Install</a>
+        <a href="https://github.com/Leizhidong-creator/modelpick">GitHub ↗</a>
       </div>
     </div>
   </nav>
@@ -51,51 +47,48 @@
   <header class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow"><span class="dot"></span> v0.2.2 · catalog 2026.11.19 · MIT</div>
-        <h1>Stop overpaying for <span class="accent">simple steps.</span></h1>
-        <p class="lede">Your agent uses one model for everything. ModelPick picks the model, shows the real cost, and gives you the key — for coding, image, video, 3D, and audio.</p>
+        <div class="eyebrow"><span class="dot"></span> v0.2.3 · catalog 2026.11.19 · MIT</div>
+        <h1>One model for<br />everything is the<br /><span class="accent">expensive</span> default.</h1>
+        <p class="lede">Your agent writes code, calls tools, and ships features — then routes every task through the same frontier model. ModelPick picks a model <strong>per node</strong>, prices it per solved task, and hands back the key.</p>
         <div class="install">
           <span class="prompt">$</span>
           <code id="hero-cmd">npm install -g modelpick</code>
           <button class="copy" data-copy="#hero-cmd">copy</button>
         </div>
-        <p class="note" style="margin-top:8px">No npm auth: <code>npm install modelpick --registry=https://leizhidong-creator.github.io/modelpick/npm/</code></p>
-        <p class="note" style="margin-top:6px">Windows one-click: <a href="install.html">Windows installer</a></p>
+        <p class="note" style="margin-top:10px">No npm auth: <code>npm install modelpick --registry=https://leizhidong-creator.github.io/modelpick/npm/</code></p>
         <div class="hero-actions">
           <a class="btn primary" href="install.html">Install in 60 seconds</a>
-          <a class="btn" href="#video">Watch the video</a>
-          <a class="btn" href="#agents">Install for your agent</a>
-          <a class="btn" href="https://github.com/Leizhidong-creator/modelpick#30-second-quickstart">Docs</a>
-          <a class="btn" href="https://registry.modelcontextprotocol.io/v0/servers?search=modelpick">MCP Registry</a>
+          <a class="btn" href="#run">See a decision</a>
+          <a class="btn" href="#agents">Connect your agent</a>
         </div>
         <div class="hero-meta">
           <span><i></i> zero dependencies</span>
-          <span><i></i> no key needed</span>
+          <span><i></i> no key needed to decide</span>
           <span><i></i> 40 models · 20 nodes</span>
         </div>
       </div>
 
       <div class="terminal-card">
         <div class="terminal-bar">
-          <span class="tdot" style="background:#ff5f56"></span>
-          <span class="tdot" style="background:#ffbd2e"></span>
-          <span class="tdot" style="background:#27c93f"></span>
+          <span class="tdot" style="background:#4a4a4f"></span>
+          <span class="tdot" style="background:#4a4a4f"></span>
+          <span class="tdot" style="background:#d6b26b"></span>
           <span class="title">modelpick — bash</span>
         </div>
         <div class="terminal-body">
           <div class="cmd"><span id="typed">modelpick pick "3D sword for a Unity game"</span><span class="cursor"></span></div>
           <div class="out"><span class="cy">3D asset generation</span> · high confidence
 
-<span style="color:#e6edf3;font-weight:600">Tripo H3.1</span> <span style="color:#8b98a5">· Tripo</span>
-quality <span class="ok">94</span>   score <span class="ok">80.6</span>/100
-cost <span class="cy">$0.21</span> / usable asset
-<span style="color:#8b98a5">$0.20 raw × 1.07 attempts</span>
+<span style="color:#ede9e0">Tripo H3.1</span> <span style="color:#8b8880">· Tripo</span>
+quality   <span class="ok">94</span>     score <span class="ok">80.6</span>/100
+cost      <span class="cy">$0.21</span> / usable asset
+          <span style="color:#6a6760">$0.20 raw × 1.07 attempts</span>
 
-<span style="color:#8b98a5">#2</span> Hunyuan3D 3.1 Pro   <span class="cy">$0.59</span> / asset
-<span style="color:#8b98a5">#3</span> Meshy 7.1          <span class="cy">$1.34</span> / asset
+<span style="color:#6a6760">#2</span>  Hunyuan3D 3.1 Pro   <span class="cy">$0.59</span> / asset
+<span style="color:#6a6760">#3</span>  Meshy 7.1           <span class="cy">$1.34</span> / asset
 
 <span class="ok">saves 6.2×</span> vs Meshy 7.1
-<span style="color:#8b98a5">connect: export TRIPO_API_KEY=...</span></div>
+<span style="color:#6a6760">connect: export TRIPO_API_KEY=…</span></div>
         </div>
       </div>
     </div>
@@ -110,89 +103,73 @@ cost <span class="cy">$0.21</span> / usable asset
     </div>
   </div>
 
-  <section id="video" style="padding-top:56px;padding-bottom:20px">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Intro video</div>
-          <h2>Not the cheapest. The best value.</h2>
-        </div>
-        <p>The problem, the 3D decision, the five-model video plan, and the evidence — with English voiceover. Captions in the repo.</p>
-      </div>
-      <div style="border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000">
-        <video controls preload="none" poster="assets/modelpick-intro-thumb.png" style="width:100%;display:block" src="assets/modelpick-intro.mp4"></video>
-      </div>
-      <p class="note" style="text-align:center">English voiceover · English + 中文 captions burned in · <a href="assets/modelpick-intro.bilingual.srt">download the bilingual SRT</a> · <a href="https://github.com/Leizhidong-creator/modelpick/blob/main/launch/video-storyboard.md">script and storyboard</a></p>
-    </div>
-  </section>
-
   <main>
     <section id="why">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <div class="kicker">The cheapest token is not the cheapest task</div>
-            <h2>Cheap tokens, expensive work.</h2>
+            <div class="kicker">The unit that matters</div>
+            <h2>Cheap tokens,<br /><em>expensive work.</em></h2>
           </div>
-          <p>A model that is 10× cheaper per token but needs 1.8× the attempts and 2× the output is not 10× cheaper. ModelPick computes the denominator that matters.</p>
+          <p>A model that is 10× cheaper per token but needs 1.8× the attempts and 2× the output is not 10× cheaper. ModelPick computes the denominator nobody quotes: dollars per usable output.</p>
         </div>
         <div class="cards-3">
           <div class="card reveal">
-            <div class="num">01 / COST</div>
+            <div class="num">01 — COST</div>
             <h3>Cost per solved task</h3>
-            <p>Price × expected attempts, cache-aware. A 48× token gap becomes a 3% cost line — and the cheap model is 27 quality points worse.</p>
-            <div class="mini">Fable 5.2 <span class="cy">$0.63</span> · Haiku 5.5 <span class="gr">$0.013</span><br />DeepSeek V4.1 Flash <span class="cy">$0.020</span></div>
+            <p>Unit price multiplied by expected attempts, cache-aware. The gap between a 48× token saving and the real bill is the whole point.</p>
+            <div class="mini">Fable 5.2 <span class="cy">$0.63</span><br />Haiku 5.5 <span class="gr">$0.013</span><br />DeepSeek V4.1 Flash <span class="cy">$0.020</span></div>
           </div>
           <div class="card reveal">
-            <div class="num">02 / CAPABILITY</div>
+            <div class="num">02 — CAPABILITY</div>
             <h3>Modality is a filter</h3>
-            <p>Text-in-image, rigging, 30s takes, lip sync, 1M context, open weights. The wrong model is rejected before it gets a score.</p>
-            <div class="mini">"headline text" → <span class="cy">minTextInImage 90</span><br />"rigged 3D model" → <span class="cy">requiresRigging</span></div>
+            <p>Text-in-image, rigging, 30-second takes, lip sync, 1M context, open weights. The wrong model is rejected before it is ever scored.</p>
+            <div class="mini">"headline text" → <span class="cy">minTextInImage 90</span><br />"rigged 3D model" → <span class="cy">rigged price tier</span><br />"30s film" → <span class="cy">30 units, not 5</span></div>
           </div>
           <div class="card reveal">
-            <div class="num">03 / INTEGRATION</div>
+            <div class="num">03 — INTEGRATION</div>
             <h3>One call inside the agent</h3>
-            <p>A zero-dependency CLI, a stdio MCP server, and a portable skill. No gateway, no proxy, no key storage.</p>
-            <div class="mini">tools: <span class="cy">pick_model</span> · plan_workflow<br />surfaces: Claude · Codex · Cursor · DSH</div>
+            <p>A zero-dependency CLI, a stdio MCP server, and a portable skill file. No gateway, no proxy, and your key never leaves the machine.</p>
+            <div class="mini">tools: <span class="cy">pick_model</span> · plan_workflow<br />hosts: Claude · Codex · Cursor · VS Code<br />keys: <span class="gr">local file, never an argument</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section>
+    <section id="run">
       <div class="wrap demo-grid">
         <div class="demo-shot reveal">
           <div class="terminal-bar">
-            <span class="tdot" style="background:#ff5f56"></span>
-            <span class="tdot" style="background:#ffbd2e"></span>
-            <span class="tdot" style="background:#27c93f"></span>
+            <span class="tdot" style="background:#4a4a4f"></span>
+            <span class="tdot" style="background:#4a4a4f"></span>
+            <span class="tdot" style="background:#d6b26b"></span>
             <span class="title">modelpick plan "30s product launch video"</span>
           </div>
-          <div class="terminal-body" style="font-size:13px">
-            <div><span class="cy">Product launch video</span> <span style="color:#8b98a5">· $0.77 estimated per run</span></div>
-            <div style="color:#8b98a5">Script → keyframes → clips → voiceover → music</div>
-            <div style="height:8px"></div>
-            <div><span style="color:#8b98a5">1</span>  Writing &amp; copy     <span style="color:#e6edf3">Gemini 4 Hydrogen</span>   <span class="ok">$0.03</span>   <span style="color:#8b98a5">q 81</span></div>
-            <div><span style="color:#8b98a5">2</span>  Image generation   <span style="color:#e6edf3">Nano Banana 2.1</span>     <span class="ok">$0.04</span>   <span style="color:#8b98a5">q 94</span></div>
-            <div><span style="color:#8b98a5">3</span>  Video generation   <span style="color:#e6edf3">Veo 3.1 Fast</span>        <span class="ok">$0.60</span>   <span style="color:#8b98a5">q 86</span></div>
-            <div><span style="color:#8b98a5">4</span>  Text to speech     <span style="color:#e6edf3">Voxtral TTS 3</span>       <span class="ok">$0.02</span>   <span style="color:#8b98a5">q 88</span></div>
-            <div><span style="color:#8b98a5">5</span>  Music generation   <span style="color:#e6edf3">Lyria 3.5</span>            <span class="ok">$0.09</span>   <span style="color:#8b98a5">q 90</span></div>
-            <div style="height:8px"></div>
-            <div><span class="ok">Total $0.77 per run</span> <span style="color:#8b98a5">· retries included</span></div>
-            <div style="color:#8b98a5">connect: GEMINI_API_KEY · FAL_KEY · MISTRAL_API_KEY</div>
+          <div class="terminal-body" style="font-size:12px">
+            <div><span class="cy">Product launch video</span> <span style="color:#6a6760">· priced before a frame renders</span></div>
+            <div style="color:#8b8880">script → keyframes → clips → voiceover → music</div>
+            <div style="height:10px"></div>
+            <div><span style="color:#6a6760">1</span>  Writing          <span style="color:#ede9e0">Gemini 4 Hydrogen</span>  <span class="ok">$0.03</span>  <span style="color:#6a6760">q 81</span></div>
+            <div><span style="color:#6a6760">2</span>  Image            <span style="color:#ede9e0">Nano Banana 2.1</span>    <span class="ok">$0.04</span>  <span style="color:#6a6760">q 94</span></div>
+            <div><span style="color:#6a6760">3</span>  Video            <span style="color:#ede9e0">Veo 3.1 Fast</span>       <span class="ok">$0.60</span>  <span style="color:#6a6760">q 86</span></div>
+            <div><span style="color:#6a6760">4</span>  Voice            <span style="color:#ede9e0">Voxtral TTS 3</span>      <span class="ok">$0.02</span>  <span style="color:#6a6760">q 88</span></div>
+            <div><span style="color:#6a6760">5</span>  Music            <span style="color:#ede9e0">Lyria 3.5</span>           <span class="ok">$0.09</span>  <span style="color:#6a6760">q 90</span></div>
+            <div style="height:10px"></div>
+            <div><span class="ok">Total $0.77 per run</span> <span style="color:#6a6760">· retries included</span></div>
+            <div style="color:#6a6760">connect: GEMINI_API_KEY · FAL_KEY · MISTRAL_API_KEY</div>
           </div>
         </div>
         <div class="demo-copy">
-          <div class="kicker">A model per node, not one model for everything</div>
+          <div class="kicker">A model per node</div>
           <h3>The launch video plan</h3>
-          <p>Script → keyframes → clips → voiceover → music. Each step gets a different model, a cost estimate, and a setup block. The total is priced before you render a frame.</p>
+          <p>A deliverable is not one call. ModelPick walks the pipeline, gives every step its own model and price, and totals it before you spend anything.</p>
           <ul class="checklist">
-            <li>Hard constraints first: duration, audio, references, resolution</li>
-            <li>Alternatives with the quality and cost trade-off spelled out</li>
-            <li>Retries included; provider price and read date attached</li>
-            <li>Works offline; no key required to decide</li>
+            <li>Hard constraints first — duration, audio, references, resolution</li>
+            <li>Alternatives with the quality and cost trade-off stated plainly</li>
+            <li>Retries and the read date on every price</li>
+            <li>A step with no eligible model returns no total, never $0</li>
           </ul>
-          <div class="install" style="margin-top:20px">
+          <div class="install" style="margin-top:24px">
             <span class="prompt">$</span>
             <code id="plan-cmd">modelpick plan "30s product launch video"</code>
             <button class="copy" data-copy="#plan-cmd">copy</button>
@@ -206,18 +183,18 @@ cost <span class="cy">$0.21</span> / usable asset
         <div class="section-head">
           <div>
             <div class="kicker">Coverage</div>
-            <h2>Every node in the agent workflow.</h2>
+            <h2>Every node in the<br />agent workflow.</h2>
           </div>
-          <p>Twenty task nodes, from a 400K-token codebase to a rigged game asset, with the two or three models that actually win each one.</p>
+          <p>Twenty task nodes, from a 400K-token codebase to a rigged game asset, each with the two or three models that actually win it.</p>
         </div>
         <div class="coverage">
-          <div class="modality"><div class="icon">⌘</div><h3>Text</h3><p>coding · review · refactor · debug · plan · long-context · research · writing · translation · extraction · classification · data · computer-use</p></div>
+          <div class="modality"><div class="icon">⌘</div><h3>Text</h3><p>coding · review · refactor · debug · planning · long-context · research · writing · translation · extraction · classification · data analysis · computer use</p></div>
           <div class="modality"><div class="icon">▧</div><h3>Image</h3><p>generation · editing · text-in-image · 4K · character consistency</p></div>
           <div class="modality"><div class="icon">▶</div><h3>Video</h3><p>image-to-video · 30s takes · dialogue · native audio · 4K</p></div>
           <div class="modality"><div class="icon">◇</div><h3>3D</h3><p>text-to-3D · image-to-3D · PBR · rigging · quad mesh</p></div>
           <div class="modality"><div class="icon">◉</div><h3>Audio</h3><p>TTS · STT · voice cloning · music · timestamps</p></div>
         </div>
-        <div class="install" style="margin-top:22px;max-width:760px">
+        <div class="install" style="margin-top:26px;max-width:780px">
           <span class="prompt">$</span>
           <code id="coverage-cmd">modelpick models --modality 3d</code>
           <button class="copy" data-copy="#coverage-cmd">copy</button>
@@ -225,15 +202,14 @@ cost <span class="cy">$0.21</span> / usable asset
       </div>
     </section>
 
-    
     <section id="start">
       <div class="wrap">
         <div class="section-head">
           <div>
             <div class="kicker">Start here</div>
-            <h2>Install. Add a key. Connect your agent.</h2>
+            <h2>Install. Add a key.<br />Connect the agent.</h2>
           </div>
-          <p>Four steps, no hidden configuration. Keys stay on this machine; the agent only sees the tools.</p>
+          <p>Four steps, no hidden configuration. Keys stay on this machine; the agent only ever sees the tools.</p>
         </div>
         <div class="startgrid">
           <div class="startcard">
@@ -246,9 +222,9 @@ cost <span class="cy">$0.21</span> / usable asset
           <div class="startcard">
             <div class="startnum">2</div>
             <h3>Add one API key</h3>
-            <p>Open the local page, click “Get a key”, paste it, then “Save &amp; test”. No key is ever pasted into chat.</p>
+            <p>Open the local page, click “Get a key”, paste, then “Save &amp; test”. The key is never pasted into chat.</p>
             <div class="install"><span class="prompt">$</span><code id="start-keys">modelpick keys --ui</code><button class="copy" data-copy="#start-keys">copy</button></div>
-            <a href="KEYS.md">Key storage and security →</a>
+            <a href="https://github.com/Leizhidong-creator/modelpick/blob/main/docs/KEYS.md">Key storage and security →</a>
           </div>
           <div class="startcard">
             <div class="startnum">3</div>
@@ -260,52 +236,27 @@ cost <span class="cy">$0.21</span> / usable asset
           <div class="startcard">
             <div class="startnum">4</div>
             <h3>Run or ask</h3>
-            <p>Use the CLI directly, or let the agent choose. Text models execute now; media execution is next.</p>
+            <p>Use the CLI directly, or let the agent choose. Text models execute today; media execution is next.</p>
             <div class="install"><span class="prompt">$</span><code id="start-run">modelpick run "fix this bug" --task coding-agent</code><button class="copy" data-copy="#start-run">copy</button></div>
+            <p class="note">MCP equivalent: <code>run_model</code> with <code>system</code>, <code>messages</code> and an optional <code>output.schema</code>. The key is read from this machine and is never an argument.</p>
             <a href="#run">How execution works →</a>
           </div>
         </div>
         <div class="startkey">
           <img src="assets/keys-ui.png" alt="ModelPick local API key page with providers, key fields, and Save & test buttons" />
-          <div class="startkey-note">The key page runs on 127.0.0.1 only, with a one-time token. Keys are stored in <code>~/.modelpick/secrets.json</code> with mode <code>0600</code>. No telemetry, no proxy.</div>
+          <div class="startkey-note">The key page runs on 127.0.0.1 with a one-time token. Keys live in <code>~/.modelpick/secrets.json</code>, owner-only — a POSIX mode where it applies, an explicit ACL on Windows. No telemetry, no proxy.</div>
         </div>
       </div>
     </section>
 
-    <section id="run">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <div class="kicker">Recommendation → execution</div>
-            <h2>Decide, then actually run it.</h2>
-          </div>
-          <p>ModelPick recommends offline. When you add a key, the same MCP server can execute text nodes and return output, token usage, and actual cost.</p>
-        </div>
-        <div class="startgrid">
-          <div class="startcard">
-            <h3>1. Pick the node model</h3>
-            <p>Hard constraints first, then quality, cost per solved task, latency, and key availability. No key required.</p>
-            <div class="install"><span class="prompt">$</span><code id="run-pick">modelpick pick "refactor this module" --task coding-agent --json</code><button class="copy" data-copy="#run-pick">copy</button></div>
-            <p style="margin-top:10px">Returns <code>recommendation.slug</code>, <code>costPerTask</code>, <code>quality</code>, and the exact <code>connection</code>.</p>
-          </div>
-          <div class="startcard">
-            <h3>2. Compress, then execute</h3>
-            <p>The main agent passes only the selected context. ModelPick checks the token budget and returns a context report; it never silently truncates.</p>
-            <div class="install"><span class="prompt">$</span><code id="run-exec">modelpick run "fix the race" --task coding-agent --context-file diff.patch --output json --schema schema.json</code><button class="copy" data-copy="#run-exec">copy</button></div>
-            <p style="margin-top:10px">Text providers today: OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter. Local Ollama needs no key. Media execution is next.</p>
-          </div>
-        </div>
-        <div class="startkey-note" style="border:1px solid var(--line);border-radius:12px;margin-top:14px">MCP equivalent: <code>run_model</code> with <code>system</code>, <code>messages</code>, <code>context</code>, and optional <code>output.schema</code>. The key is read from this machine and is never an MCP argument.</div>
-      </div>
-    </section>
-<section id="agents">
+    <section id="agents">
       <div class="wrap">
         <div class="section-head">
           <div>
             <div class="kicker">Install</div>
             <h2>Set up your agent.</h2>
           </div>
-          <p>Pick an agent. Copy the command. Restart it. The config below is what gets written — no hidden step.</p>
+          <p>Pick an agent, copy the command, restart it. The config shown is exactly what gets written — no hidden step.</p>
         </div>
         <div class="agents" role="tablist" aria-label="Agent setup">
           <button class="agent active" data-agent="claude" role="tab" aria-selected="true"><b>Claude Code</b><span>claude-code</span></button>
@@ -342,10 +293,10 @@ cost <span class="cy">$0.21</span> / usable asset
       <div class="wrap">
         <div class="section-head">
           <div>
-            <div class="kicker">Tested, not guessed</div>
-            <h2>Every pick has a test.</h2>
+            <div class="kicker">Evidence, with its limits</div>
+            <h2>Every pick has a test.<br />No pick has a guarantee.</h2>
           </div>
-          <p>115 development runs and 35 held-out runs. Every pick, constraint, and price perturbation is in the repo.</p>
+          <p>What follows is a decision benchmark — it proves the router is consistent and honours constraints. It does not prove the quality scores are right. That distinction is stated everywhere it matters.</p>
         </div>
         <div class="bench">
           <div class="bench-shot reveal">
@@ -362,8 +313,8 @@ cost <span class="cy">$0.21</span> / usable asset
                 <tr><td>p95 latency</td><td>1.1ms</td><td>1.1ms</td><td>≤300ms</td></tr>
               </tbody>
             </table>
-            <p class="note">Decision benchmark, not a model-output benchmark. Quality labels are expert-authored; media scores are priors. Full methodology and known gaps in the repo.</p>
-            <div style="margin-top:18px"><a class="btn" href="https://github.com/Leizhidong-creator/modelpick/blob/main/tests/TEST_PLAN.md">Read the test plan</a></div>
+            <p class="note">Read this honestly: the accept lists and the scorer share a codebase, so a perfect score means the engine is self-consistent, not externally validated. Text quality comes from public leaderboards; media quality is an expert prior. A measured, published leaderboard is the next milestone.</p>
+            <div style="margin-top:20px"><a class="btn" href="https://github.com/Leizhidong-creator/modelpick/blob/main/tests/TEST_PLAN.md">Read the test plan</a></div>
           </div>
         </div>
       </div>
@@ -374,9 +325,9 @@ cost <span class="cy">$0.21</span> / usable asset
         <div class="section-head">
           <div>
             <div class="kicker">Built to change</div>
-            <h2>Change the data, not the engine.</h2>
+            <h2>Change the data,<br />not the engine.</h2>
           </div>
-          <p>Prices move weekly. New providers appear monthly. The scoring engine, retry curve, and presets are JSON you can edit — with validation and a benchmark to catch regressions.</p>
+          <p>Prices move weekly and new providers appear monthly. The scoring engine, retry curve, and presets are JSON you can edit — with validation and a benchmark to catch regressions.</p>
         </div>
         <div class="split">
           <div class="code-card">
@@ -406,9 +357,9 @@ plans.json    multi-step workflows
 
     <section class="cta">
       <div class="wrap">
-        <div class="kicker">Free, MIT, no telemetry</div>
+        <div class="kicker">Free · MIT · no telemetry</div>
         <h2>Use it from your agent.</h2>
-        <p>One command. No signup. No key needed to decide. If it saves you money, star the repo — that is the whole distribution plan.</p>
+        <p>One command, no signup, no key needed to decide. If it saves you money, star the repo — that is the whole distribution plan.</p>
         <div class="install">
           <span class="prompt">$</span>
           <code id="cta-cmd">npm install -g modelpick</code>
@@ -424,16 +375,17 @@ plans.json    multi-step workflows
 
   <footer>
     <div class="wrap footer-grid">
-      <div>ModelPick v0.1.0 · MIT © 2026 Lei Zhidong · catalog 2026.11.19</div>
+      <div>ModelPick v0.2.3 · MIT © 2026 Lei Zhidong · catalog 2026.11.19</div>
       <div class="footer-links">
         <a href="https://github.com/Leizhidong-creator/modelpick">GitHub</a>
         <a href="https://github.com/Leizhidong-creator/modelpick/blob/main/docs/DATA.md">Data</a>
-        <a href="https://github.com/Leizhidong-creator/modelpick/blob/main/tests/TEST_PLAN.md">Tests</a> · <a href="eval.html">Eval</a>
+        <a href="https://github.com/Leizhidong-creator/modelpick/blob/main/tests/TEST_PLAN.md">Tests</a>
+        <a href="eval.html">Eval</a>
         <a href="https://github.com/Leizhidong-creator/modelpick/issues">Issues</a>
       </div>
     </div>
   </footer>
 
-  <script src="app.js?v=0.2.2"></script>
+  <script src="app.js?v=0.2.3"></script>
 </body>
 </html>

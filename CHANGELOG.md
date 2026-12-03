@@ -2,6 +2,35 @@
 
 All notable changes to ModelPick are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
+## [0.2.3] — 2026-12-03
+
+### Fixed — money and keys
+
+- **Video duration is a workload.** A 30-second request now prices 30 units instead of reusing the 5-second default, so the budget filter and the quote agree.
+- **Rigging prices the rigged tier.** A rigged 3D asset is billed at the `rig + animation` variant instead of the plain textured default.
+- **`run_model` bills cache and reasoning tokens.** Cached input uses the cached rate, reasoning tokens are counted, and a gateway-reported settled cost wins over the catalog price.
+- **Google requests now send `maxOutputTokens`.** The reserved output budget was previously withheld from the provider.
+- **OpenRouter uses its own model id** (`vendor/model`) instead of the direct-provider id.
+- **An unroutable plan step returns `null`**, never `$0`. Plans carry `complete` and `unresolvedSteps`.
+- **Negative and empty prices are rejected** by catalog validation (amount, cachedInput, variant lists).
+- **MCP tool arguments are validated** before dispatch, so a negative `context_tokens` or `max_cost` can no longer produce a negative cost per solved task.
+
+### Fixed — security
+
+- **The key wizard no longer echoes the key in plaintext.** The readline interface is torn down around every hidden prompt.
+- **Agent configs keep their permissions.** `setup` rewrites an existing MCP config with its original mode instead of forcing `0644`.
+- **Windows key files get a real ACL.** `icacls` restricts `secrets.json` to the current user, and `secretsProtection()` reports what was actually applied.
+- **Provider errors are redacted.** The request key and common key shapes are stripped before an error reaches the terminal or MCP.
+- **A malformed request URL returns 400** instead of terminating the local key page.
+- **`messages`-only routing works.** A call with no `prompt` routes from the last user turn.
+
+### Changed
+
+- `catalog/checksums.json` regenerated; `modelpick verify` is green again and reports `OK`.
+- Policy description now states the real `qualityTolerance` instead of a stale number.
+- README and the documentation site rebuilt around one honest framing: what is measured, what is a prior, and what is next.
+
+
 ## [0.1.0] — 2026-11-19
 
 ### Added

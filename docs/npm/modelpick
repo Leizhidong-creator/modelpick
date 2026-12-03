@@ -1,7 +1,7 @@
 {
   "name": "modelpick",
   "dist-tags": {
-    "latest": "0.2.2"
+    "latest": "0.2.3"
   },
   "versions": {
     "0.2.2": {
@@ -10,6 +10,23 @@
         "integrity": "sha512-S0VZUnwLNMzeu+cSsCe+6E/LZIaVVpqXlASdMun3sALXZzzbOvkrebDyyDT2pyGM5P6nkz4gSCdBvOtAmnqBXA=="
       },
       "version": "0.2.2",
+      "license": "MIT",
+      "dependencies": {},
+      "name": "modelpick",
+      "description": "Pick the right model at every step of an AI agent workflow — with cost per solved task, not guesswork.",
+      "engines": {
+        "node": ">=20.11"
+      },
+      "bin": {
+        "modelpick": "./bin/modelpick.js"
+      }
+    },
+    "0.2.3": {
+      "dist": {
+        "tarball": "https://github.com/Leizhidong-creator/modelpick/releases/download/v0.2.3/modelpick-0.2.3.tgz",
+        "integrity": "sha512-fB/BSyUPDNB4ydIWahAsDvsi48fa8KbjvgdfofPf1o+5h6tJQkuPjuBBena7GJvLL8sI5Wa1czbfaefb7O4rRw=="
+      },
+      "version": "0.2.3",
       "license": "MIT",
       "dependencies": {},
       "name": "modelpick",

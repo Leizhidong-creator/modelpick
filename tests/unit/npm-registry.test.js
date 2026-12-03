@@ -14,7 +14,11 @@ test('static npm registry metadata matches the package version', () => {
   assert.equal(registry['dist-tags'].latest, pkg.version);
   const version = registry.versions[pkg.version];
   assert.ok(version, `missing ${pkg.version}`);
-  assert.match(version.dist.tarball, /releases\/download\/v0\.2\.2\/modelpick-0\.2\.2\.tgz$/);
+  const expectedTarball = `releases/download/v${pkg.version}/modelpick-${pkg.version}.tgz`;
+  assert.ok(
+    version.dist.tarball.endsWith(expectedTarball),
+    `tarball should end with ${expectedTarball}, got ${version.dist.tarball}`
+  );
   assert.match(version.dist.integrity, /^sha512-/);
   assert.deepEqual(version.bin, pkg.bin);
 });

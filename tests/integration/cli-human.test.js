@@ -73,9 +73,12 @@ test('human verify prints a receipt', () => {
 });
 
 test('version, help, and unknown command render', () => {
+  const root = path.resolve(import.meta.dirname, '..', '..');
+  const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+  const escaped = pkg.version.replace(/\./g, '\\.');
   const version = runCli(['version']);
   assert.equal(version.status, 0);
-  assert.match(version.stdout, /0\.2\.2/);
+  assert.match(version.stdout, new RegExp(escaped));
 
   const help = runCli(['help']);
   assert.equal(help.status, 0);
