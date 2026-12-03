@@ -2,6 +2,13 @@
 
 All notable changes to ModelPick are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
+## [0.3.4] — 2026-12-03
+
+### Fixed
+
+- **The film would not play in a browser.** It was encoded without `+faststart`, so the `moov` index sat at the end of the file and the player had to download all 11.4 MB before showing a frame — which reads as an infinite spinner. Re-encoded with the index first, at CRF 23 and a lighter audio bitrate: 11.4 MB → 9.6 MB, and it now streams.
+- **Two tests guard it from happening again**: one asserts `moov` precedes `mdat`, the other asserts the `docs/` copy has not drifted from `assets/`.
+
 ## [0.3.3] — 2026-12-03
 
 ### Changed

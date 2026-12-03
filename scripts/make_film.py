@@ -517,7 +517,8 @@ def main():
     out = ASSETS / "modelpick-intro.mp4"
     subprocess.run([ff, "-y", "-framerate", str(FPS), "-i", str(FRAMES / "%05d.png"),
                     "-i", str(WORK / "mix.wav"), "-c:v", "libx264", "-pix_fmt", "yuv420p",
-                    "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k",
+                    "-crf", "23", "-preset", "slow", "-profile:v", "high", "-level", "4.0",
+                    "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k",
                     "-shortest", str(out)], check=True, capture_output=True)
 
     Image.open(FRAMES / f"{int(1.6 * FPS):05d}.png").save(ASSETS / "modelpick-intro-thumb.png")
