@@ -2,6 +2,16 @@
 
 All notable changes to ModelPick are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
+## [0.3.2] — 2026-12-03
+
+### Fixed
+
+- **The README showed the old banner.** GitHub's image proxy caches by URL, so a rewritten `social-preview.png` kept rendering the previous teal card. The card is now published as `social-card.png`, and the site's `og:image` points at the same file.
+- **The loop animation jumped.** It revealed lines in seven coarse steps with an empty lower half. It now types the command, holds a short pause, fades each result line in on a fixed beat, holds, and resets — 43 frames at 20fps, 28 KB, one palette.
+- **The button glyph rendered as a tofu box.** `↗` is not in Consolas; the label uses `→`.
+- **The site still served the old film.** `docs/assets/` holds its own copy; the new 78-second cut and thumbnail are now synced there.
+- Badge row reduced from five inconsistent colours to four in one colour.
+
 ## [0.3.1] — 2026-12-03
 
 ### Changed

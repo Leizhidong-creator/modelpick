@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T09:21:21.255Z",
+  "generatedAt": "2026-12-03T09:29:34.027Z",
   "catalogVersion": "2026.12.03",
   "scenarios": 39,
   "runs": 115,
@@ -10,7 +10,7 @@
     "top3": 1,
     "constraintPass": 1,
     "medianCostRegret": 0,
-    "p95Ms": 15.9,
+    "p95Ms": 14.4,
     "priceStability": 1
   },
   "thresholds": {
@@ -38,7 +38,7 @@
       ],
       "costPerTask": 0.174245,
       "quality": 87.3,
-      "elapsedMs": 20.1,
+      "elapsedMs": 18.39,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -56,7 +56,7 @@
       ],
       "costPerTask": 0.174245,
       "quality": 87.3,
-      "elapsedMs": 5.39,
+      "elapsedMs": 8.4,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -74,7 +74,7 @@
       ],
       "costPerTask": 0.174245,
       "quality": 87.3,
-      "elapsedMs": 4.73,
+      "elapsedMs": 8.52,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -92,7 +92,7 @@
       ],
       "costPerTask": 0.13152,
       "quality": 85.53,
-      "elapsedMs": 11.11,
+      "elapsedMs": 8.06,
       "costRegret": 0.009254569731571318,
       "reasons": [],
       "pass": true
@@ -110,7 +110,7 @@
       ],
       "costPerTask": 0.130314,
       "quality": 86.16,
-      "elapsedMs": 5.07,
+      "elapsedMs": 7.8,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -128,7 +128,7 @@
       ],
       "costPerTask": 0.13152,
       "quality": 85.53,
-      "elapsedMs": 4.72,
+      "elapsedMs": 13.33,
       "costRegret": 0.009254569731571318,
       "reasons": [],
       "pass": true
@@ -146,7 +146,7 @@
       ],
       "costPerTask": 0.087772,
       "quality": 85.29,
-      "elapsedMs": 16.33,
+      "elapsedMs": 10.94,
       "costRegret": 0.0075301896322145625,
       "reasons": [],
       "pass": true
@@ -164,7 +164,7 @@
       ],
       "costPerTask": 0.087116,
       "quality": 85.81,
-      "elapsedMs": 6.6,
+      "elapsedMs": 6.56,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -182,7 +182,7 @@
       ],
       "costPerTask": 0.319939,
       "quality": 91.78,
-      "elapsedMs": 5.55,
+      "elapsedMs": 7.05,
       "costRegret": 2.672563019422379,
       "reasons": [],
       "pass": true
@@ -200,7 +200,7 @@
       ],
       "costPerTask": 0.193481,
       "quality": 86.32,
-      "elapsedMs": 9.59,
+      "elapsedMs": 5.8,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -218,7 +218,7 @@
       ],
       "costPerTask": 0.193481,
       "quality": 86.32,
-      "elapsedMs": 5.22,
+      "elapsedMs": 8.84,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -236,7 +236,7 @@
       ],
       "costPerTask": 0.193481,
       "quality": 86.32,
-      "elapsedMs": 12.55,
+      "elapsedMs": 14.69,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -254,7 +254,7 @@
       ],
       "costPerTask": 0.068558,
       "quality": 86.71,
-      "elapsedMs": 10.44,
+      "elapsedMs": 8.97,
       "costRegret": 0.023421755810655285,
       "reasons": [],
       "pass": true
@@ -272,7 +272,7 @@
       ],
       "costPerTask": 0.066989,
       "quality": 88.44,
-      "elapsedMs": 5.07,
+      "elapsedMs": 5.37,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -290,7 +290,7 @@
       ],
       "costPerTask": 0.066989,
       "quality": 88.44,
-      "elapsedMs": 14.38,
+      "elapsedMs": 6.84,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -308,7 +308,7 @@
       ],
       "costPerTask": 0.64701,
       "quality": 86.42,
-      "elapsedMs": 15.7,
+      "elapsedMs": 5.34,
       "costRegret": 0.3694144838212634,
       "reasons": [],
       "pass": true
@@ -326,7 +326,7 @@
       ],
       "costPerTask": 0.472472,
       "quality": 80.02,
-      "elapsedMs": 15.93,
+      "elapsedMs": 6.57,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -344,7 +344,7 @@
       ],
       "costPerTask": 0.80808,
       "quality": 91.41,
-      "elapsedMs": 16.21,
+      "elapsedMs": 14.41,
       "costRegret": 0.7103235747303545,
       "reasons": [],
       "pass": true
@@ -362,7 +362,7 @@
       ],
       "costPerTask": 0.163834,
       "quality": 80.57,
-      "elapsedMs": 11.89,
+      "elapsedMs": 9.43,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -380,7 +380,7 @@
       ],
       "costPerTask": 0.163834,
       "quality": 80.57,
-      "elapsedMs": 18.5,
+      "elapsedMs": 12.87,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -398,7 +398,7 @@
       ],
       "costPerTask": 0.291288,
       "quality": 88.96,
-      "elapsedMs": 9.62,
+      "elapsedMs": 11.19,
       "costRegret": 0.7779459697010387,
       "reasons": [],
       "pass": true
@@ -416,7 +416,7 @@
       ],
       "costPerTask": 0.03566,
       "quality": 87.92,
-      "elapsedMs": 6.61,
+      "elapsedMs": 11.82,
       "costRegret": 0.8211531586742248,
       "reasons": [],
       "pass": true
@@ -434,7 +434,7 @@
       ],
       "costPerTask": 0.019581,
       "quality": 81.24,
-      "elapsedMs": 5.77,
+      "elapsedMs": 12.58,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -452,7 +452,7 @@
       ],
       "costPerTask": 0.03566,
       "quality": 87.92,
-      "elapsedMs": 9.05,
+      "elapsedMs": 12.23,
       "costRegret": 0.8211531586742248,
       "reasons": [],
       "pass": true
@@ -470,7 +470,7 @@
       ],
       "costPerTask": 0.030912,
       "quality": 80.55,
-      "elapsedMs": 12.81,
+      "elapsedMs": 13.43,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -488,7 +488,7 @@
       ],
       "costPerTask": 0.030912,
       "quality": 80.55,
-      "elapsedMs": 10.65,
+      "elapsedMs": 14.48,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -506,7 +506,7 @@
       ],
       "costPerTask": 0.205248,
       "quality": 94.4,
-      "elapsedMs": 8.05,
+      "elapsedMs": 13.93,
       "costRegret": 5.639751552795032,
       "reasons": [],
       "pass": true
@@ -524,7 +524,7 @@
       ],
       "costPerTask": 0.006569,
       "quality": 62.41,
-      "elapsedMs": 9.09,
+      "elapsedMs": 11.01,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -542,7 +542,7 @@
       ],
       "costPerTask": 0.006569,
       "quality": 62.41,
-      "elapsedMs": 16.26,
+      "elapsedMs": 6.86,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -560,7 +560,7 @@
       ],
       "costPerTask": 0.0008,
       "quality": 70.91,
-      "elapsedMs": 6.28,
+      "elapsedMs": 11.06,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -578,7 +578,7 @@
       ],
       "costPerTask": 0.0008,
       "quality": 70.91,
-      "elapsedMs": 6.9,
+      "elapsedMs": 17.06,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -596,7 +596,7 @@
       ],
       "costPerTask": 0.145436,
       "quality": 85.7,
-      "elapsedMs": 6.78,
+      "elapsedMs": 6.72,
       "costRegret": 0.009278343361161456,
       "reasons": [],
       "pass": true
@@ -614,7 +614,7 @@
       ],
       "costPerTask": 0.144099,
       "quality": 86.34,
-      "elapsedMs": 5.91,
+      "elapsedMs": 8.81,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -632,7 +632,7 @@
       ],
       "costPerTask": 0.145436,
       "quality": 85.7,
-      "elapsedMs": 15.73,
+      "elapsedMs": 7.82,
       "costRegret": 0.009278343361161456,
       "reasons": [],
       "pass": true
@@ -650,7 +650,7 @@
       ],
       "costPerTask": 0.080992,
       "quality": 91.31,
-      "elapsedMs": 12.58,
+      "elapsedMs": 6.18,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -668,7 +668,7 @@
       ],
       "costPerTask": 0.080992,
       "quality": 91.31,
-      "elapsedMs": 6.56,
+      "elapsedMs": 16.86,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -686,7 +686,7 @@
       ],
       "costPerTask": 0.080992,
       "quality": 91.31,
-      "elapsedMs": 12.16,
+      "elapsedMs": 11.48,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -704,7 +704,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.33,
+      "elapsedMs": 1.4,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -719,6 +719,78 @@
         "seedream-5.5",
         "nano-banana-2.1",
         "gpt-image-2"
+      ],
+      "costPerTask": 0.0336,
+      "quality": 90.65,
+      "elapsedMs": 1.42,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-hero-coffee",
+      "mode": "quality",
+      "task": "image-gen",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036254,
+      "quality": 93.65,
+      "elapsedMs": 1.36,
+      "costRegret": 0.07898809523809534,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-headline-text",
+      "mode": "balanced",
+      "task": "image-gen",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "gpt-image-2",
+        "nano-banana-pro"
+      ],
+      "costPerTask": 0.0336,
+      "quality": 90.65,
+      "elapsedMs": 1.62,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-headline-text",
+      "mode": "cost",
+      "task": "image-gen",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "gpt-image-2",
+        "nano-banana-pro"
+      ],
+      "costPerTask": 0.0336,
+      "quality": 90.65,
+      "elapsedMs": 1.36,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-headline-text",
+      "mode": "quality",
+      "task": "image-gen",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "gpt-image-2",
+        "nano-banana-pro"
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
@@ -728,78 +800,6 @@
       "pass": true
     },
     {
-      "scenario": "image-hero-coffee",
-      "mode": "quality",
-      "task": "image-gen",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036254,
-      "quality": 93.65,
-      "elapsedMs": 1.01,
-      "costRegret": 0.07898809523809534,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-headline-text",
-      "mode": "balanced",
-      "task": "image-gen",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "gpt-image-2",
-        "nano-banana-pro"
-      ],
-      "costPerTask": 0.0336,
-      "quality": 90.65,
-      "elapsedMs": 1.41,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-headline-text",
-      "mode": "cost",
-      "task": "image-gen",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "gpt-image-2",
-        "nano-banana-pro"
-      ],
-      "costPerTask": 0.0336,
-      "quality": 90.65,
-      "elapsedMs": 0.94,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-headline-text",
-      "mode": "quality",
-      "task": "image-gen",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "gpt-image-2",
-        "nano-banana-pro"
-      ],
-      "costPerTask": 0.0336,
-      "quality": 90.65,
-      "elapsedMs": 0.96,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
       "scenario": "image-remove-bg",
       "mode": "balanced",
       "task": "image-edit",
@@ -812,7 +812,7 @@
       ],
       "costPerTask": 0.036187,
       "quality": 93.8,
-      "elapsedMs": 1.36,
+      "elapsedMs": 2.02,
       "costRegret": 0.08376759508834962,
       "reasons": [],
       "pass": true
@@ -830,86 +830,104 @@
       ],
       "costPerTask": 0.03339,
       "quality": 91.2,
+      "elapsedMs": 1.75,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-remove-bg",
+      "mode": "quality",
+      "task": "image-edit",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036187,
+      "quality": 93.8,
+      "elapsedMs": 1.53,
+      "costRegret": 0.08376759508834962,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-recolor-jacket",
+      "mode": "balanced",
+      "task": "image-edit",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036187,
+      "quality": 93.8,
+      "elapsedMs": 1.4,
+      "costRegret": 0.08376759508834962,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-recolor-jacket",
+      "mode": "cost",
+      "task": "image-edit",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "nano-banana-2.1",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.03339,
+      "quality": 91.2,
+      "elapsedMs": 1.49,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-recolor-jacket",
+      "mode": "quality",
+      "task": "image-edit",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036187,
+      "quality": 93.8,
+      "elapsedMs": 1.23,
+      "costRegret": 0.08376759508834962,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-4k-chinese-poster",
+      "mode": "balanced",
+      "task": "image-gen",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "gpt-image-2",
+        "nano-banana-pro"
+      ],
+      "costPerTask": 0.0336,
+      "quality": 90.65,
       "elapsedMs": 1.17,
       "costRegret": 0,
       "reasons": [],
       "pass": true
     },
     {
-      "scenario": "image-remove-bg",
-      "mode": "quality",
-      "task": "image-edit",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036187,
-      "quality": 93.8,
-      "elapsedMs": 1.09,
-      "costRegret": 0.08376759508834962,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-recolor-jacket",
-      "mode": "balanced",
-      "task": "image-edit",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036187,
-      "quality": 93.8,
-      "elapsedMs": 1.91,
-      "costRegret": 0.08376759508834962,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-recolor-jacket",
-      "mode": "cost",
-      "task": "image-edit",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "nano-banana-2.1",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.03339,
-      "quality": 91.2,
-      "elapsedMs": 5.14,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-recolor-jacket",
-      "mode": "quality",
-      "task": "image-edit",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036187,
-      "quality": 93.8,
-      "elapsedMs": 2,
-      "costRegret": 0.08376759508834962,
-      "reasons": [],
-      "pass": true
-    },
-    {
       "scenario": "image-4k-chinese-poster",
-      "mode": "balanced",
+      "mode": "cost",
       "task": "image-gen",
       "chosen": "seedream-5.5",
       "chosenName": "Seedream 5.5",
@@ -920,97 +938,79 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
+      "elapsedMs": 1.3,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-4k-chinese-poster",
+      "mode": "quality",
+      "task": "image-gen",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "gpt-image-2",
+        "nano-banana-pro"
+      ],
+      "costPerTask": 0.0336,
+      "quality": 90.65,
+      "elapsedMs": 1.44,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-cheap-draft",
+      "mode": "balanced",
+      "task": "image-gen",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036254,
+      "quality": 93.65,
+      "elapsedMs": 1.16,
+      "costRegret": 0.07898809523809534,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-cheap-draft",
+      "mode": "cost",
+      "task": "image-gen",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "nano-banana-2.1",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.0336,
+      "quality": 90.65,
+      "elapsedMs": 1.42,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-cheap-draft",
+      "mode": "quality",
+      "task": "image-gen",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036254,
+      "quality": 93.65,
       "elapsedMs": 1.64,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-4k-chinese-poster",
-      "mode": "cost",
-      "task": "image-gen",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "gpt-image-2",
-        "nano-banana-pro"
-      ],
-      "costPerTask": 0.0336,
-      "quality": 90.65,
-      "elapsedMs": 1.84,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-4k-chinese-poster",
-      "mode": "quality",
-      "task": "image-gen",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "gpt-image-2",
-        "nano-banana-pro"
-      ],
-      "costPerTask": 0.0336,
-      "quality": 90.65,
-      "elapsedMs": 3.35,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-cheap-draft",
-      "mode": "balanced",
-      "task": "image-gen",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036254,
-      "quality": 93.65,
-      "elapsedMs": 2.44,
-      "costRegret": 0.07898809523809534,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-cheap-draft",
-      "mode": "cost",
-      "task": "image-gen",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "nano-banana-2.1",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.0336,
-      "quality": 90.65,
-      "elapsedMs": 1.97,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-cheap-draft",
-      "mode": "quality",
-      "task": "image-gen",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036254,
-      "quality": 93.65,
-      "elapsedMs": 2.01,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1028,7 +1028,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.18,
+      "elapsedMs": 3.38,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1046,7 +1046,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 1.08,
+      "elapsedMs": 2.46,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1064,7 +1064,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.07,
+      "elapsedMs": 2.13,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1082,7 +1082,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.12,
+      "elapsedMs": 1.75,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1100,7 +1100,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 1.06,
+      "elapsedMs": 2.32,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1118,7 +1118,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.11,
+      "elapsedMs": 1.37,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1136,7 +1136,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 2.02,
+      "elapsedMs": 1.83,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1154,7 +1154,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 1.49,
+      "elapsedMs": 2.79,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1172,7 +1172,7 @@
       ],
       "costPerTask": 0.84309,
       "quality": 94,
-      "elapsedMs": 2.22,
+      "elapsedMs": 2.21,
       "costRegret": 0.41458053691275176,
       "reasons": [],
       "pass": true
@@ -1189,7 +1189,7 @@
       ],
       "costPerTask": 15.43872,
       "quality": 93,
-      "elapsedMs": 1.53,
+      "elapsedMs": 1.3,
       "costRegret": 17.31206632743835,
       "reasons": [],
       "pass": true
@@ -1206,7 +1206,7 @@
       ],
       "costPerTask": 5.05854,
       "quality": 94,
-      "elapsedMs": 1.59,
+      "elapsedMs": 1.1,
       "costRegret": 5,
       "reasons": [],
       "pass": true
@@ -1223,7 +1223,7 @@
       ],
       "costPerTask": 5.05854,
       "quality": 94,
-      "elapsedMs": 3.22,
+      "elapsedMs": 1.06,
       "costRegret": 5,
       "reasons": [],
       "pass": true
@@ -1241,7 +1241,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 2.18,
+      "elapsedMs": 1.43,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1259,7 +1259,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 1.86,
+      "elapsedMs": 1.19,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1277,7 +1277,7 @@
       ],
       "costPerTask": 0.84309,
       "quality": 94,
-      "elapsedMs": 1.28,
+      "elapsedMs": 2.02,
       "costRegret": 0.41458053691275176,
       "reasons": [],
       "pass": true
@@ -1294,7 +1294,7 @@
       ],
       "costPerTask": 2.29,
       "quality": 89,
-      "elapsedMs": 1.21,
+      "elapsedMs": 1.66,
       "costRegret": 1.7161987450924574,
       "reasons": [],
       "pass": true
@@ -1311,7 +1311,7 @@
       ],
       "costPerTask": 2.29,
       "quality": 89,
-      "elapsedMs": 1.11,
+      "elapsedMs": 2.02,
       "costRegret": 1.7161987450924574,
       "reasons": [],
       "pass": true
@@ -1328,7 +1328,7 @@
       ],
       "costPerTask": 2.57312,
       "quality": 93,
-      "elapsedMs": 1.12,
+      "elapsedMs": 2.44,
       "costRegret": 2.0520110545730583,
       "reasons": [],
       "pass": true
@@ -1344,7 +1344,7 @@
       ],
       "costPerTask": 5.14624,
       "quality": 93,
-      "elapsedMs": 2.51,
+      "elapsedMs": 2.15,
       "costRegret": 5.104022109146117,
       "reasons": [],
       "pass": true
@@ -1360,7 +1360,7 @@
       ],
       "costPerTask": 5.14624,
       "quality": 93,
-      "elapsedMs": 2.19,
+      "elapsedMs": 1.38,
       "costRegret": 5.104022109146117,
       "reasons": [],
       "pass": true
@@ -1376,7 +1376,7 @@
       ],
       "costPerTask": 5.14624,
       "quality": 93,
-      "elapsedMs": 1.28,
+      "elapsedMs": 1.72,
       "costRegret": 5.104022109146117,
       "reasons": [],
       "pass": true
@@ -1394,172 +1394,13 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 2.28,
+      "elapsedMs": 1.86,
       "costRegret": 0,
       "reasons": [],
       "pass": true
     },
     {
       "scenario": "3d-sword",
-      "mode": "cost",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "trellis-2",
-        "hunyuan3d-3.1-pro"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 2.57,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-sword",
-      "mode": "quality",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "hunyuan3d-3.1-pro",
-        "meshy-7.1"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 4.72,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-rigged-character",
-      "mode": "balanced",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "meshy-7.1"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 4.36,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-rigged-character",
-      "mode": "cost",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "meshy-7.1"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 2.35,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-rigged-character",
-      "mode": "quality",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "meshy-7.1"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 2.16,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-barrel-cheap",
-      "mode": "balanced",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "trellis-2",
-        "meshy-7.1"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 1.33,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-barrel-cheap",
-      "mode": "cost",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "trellis-2",
-        "hunyuan3d-3.1-pro"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 1.21,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-barrel-cheap",
-      "mode": "quality",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "hunyuan3d-3.1-pro",
-        "meshy-7.1"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 1.54,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-hero-character",
-      "mode": "balanced",
-      "task": "3d-gen",
-      "chosen": "tripo-h3.1",
-      "chosenName": "Tripo H3.1",
-      "top3": [
-        "tripo-h3.1",
-        "trellis-2",
-        "meshy-7.1"
-      ],
-      "costPerTask": 0.2148,
-      "quality": 94,
-      "elapsedMs": 1.53,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "3d-hero-character",
       "mode": "cost",
       "task": "3d-gen",
       "chosen": "tripo-h3.1",
@@ -1577,6 +1418,165 @@
       "pass": true
     },
     {
+      "scenario": "3d-sword",
+      "mode": "quality",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "hunyuan3d-3.1-pro",
+        "meshy-7.1"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 1.57,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-rigged-character",
+      "mode": "balanced",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "meshy-7.1"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 3.17,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-rigged-character",
+      "mode": "cost",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "meshy-7.1"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 2.66,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-rigged-character",
+      "mode": "quality",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "meshy-7.1"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 2.79,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-barrel-cheap",
+      "mode": "balanced",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "trellis-2",
+        "meshy-7.1"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 1.55,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-barrel-cheap",
+      "mode": "cost",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "trellis-2",
+        "hunyuan3d-3.1-pro"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 1.55,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-barrel-cheap",
+      "mode": "quality",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "hunyuan3d-3.1-pro",
+        "meshy-7.1"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 2.78,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-hero-character",
+      "mode": "balanced",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "trellis-2",
+        "meshy-7.1"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 2.87,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "3d-hero-character",
+      "mode": "cost",
+      "task": "3d-gen",
+      "chosen": "tripo-h3.1",
+      "chosenName": "Tripo H3.1",
+      "top3": [
+        "tripo-h3.1",
+        "trellis-2",
+        "hunyuan3d-3.1-pro"
+      ],
+      "costPerTask": 0.2148,
+      "quality": 94,
+      "elapsedMs": 2.69,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
       "scenario": "3d-hero-character",
       "mode": "quality",
       "task": "3d-gen",
@@ -1589,7 +1589,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 2.43,
+      "elapsedMs": 1.8,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1607,7 +1607,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.62,
+      "elapsedMs": 1.27,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1625,7 +1625,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 2.99,
+      "elapsedMs": 1.24,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1643,7 +1643,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 3.09,
+      "elapsedMs": 3.65,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1660,216 +1660,216 @@
       ],
       "costPerTask": 0.01508,
       "quality": 88,
-      "elapsedMs": 1.3,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "tts-warm-narration",
-      "mode": "cost",
-      "task": "tts",
-      "chosen": "voxtral-tts-3",
-      "chosenName": "Voxtral TTS 3",
-      "top3": [
-        "voxtral-tts-3",
-        "eleven-v4"
-      ],
-      "costPerTask": 0.01508,
-      "quality": 88,
-      "elapsedMs": 1.19,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "tts-warm-narration",
-      "mode": "quality",
-      "task": "tts",
-      "chosen": "eleven-v4",
-      "chosenName": "Eleven v4",
-      "top3": [
-        "eleven-v4",
-        "voxtral-tts-3"
-      ],
-      "costPerTask": 0.08488,
-      "quality": 95,
-      "elapsedMs": 1.25,
-      "costRegret": 4.628647214854111,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "tts-cheap-bulk",
-      "mode": "balanced",
-      "task": "tts",
-      "chosen": "voxtral-tts-3",
-      "chosenName": "Voxtral TTS 3",
-      "top3": [
-        "voxtral-tts-3",
-        "eleven-v4"
-      ],
-      "costPerTask": 0.01508,
-      "quality": 88,
-      "elapsedMs": 0.8,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "tts-cheap-bulk",
-      "mode": "cost",
-      "task": "tts",
-      "chosen": "voxtral-tts-3",
-      "chosenName": "Voxtral TTS 3",
-      "top3": [
-        "voxtral-tts-3",
-        "eleven-v4"
-      ],
-      "costPerTask": 0.01508,
-      "quality": 88,
-      "elapsedMs": 0.74,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "tts-cheap-bulk",
-      "mode": "quality",
-      "task": "tts",
-      "chosen": "eleven-v4",
-      "chosenName": "Eleven v4",
-      "top3": [
-        "eleven-v4",
-        "voxtral-tts-3"
-      ],
-      "costPerTask": 0.08488,
-      "quality": 95,
-      "elapsedMs": 0.75,
-      "costRegret": 4.628647214854111,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-podcast",
-      "mode": "balanced",
-      "task": "stt",
-      "chosen": "voxtral-small-transcribe-3",
-      "chosenName": "Voxtral Small Transcribe 3",
-      "top3": [
-        "voxtral-small-transcribe-3",
-        "gpt-transcribe"
-      ],
-      "costPerTask": 0.0452,
-      "quality": 90,
-      "elapsedMs": 1.01,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-podcast",
-      "mode": "cost",
-      "task": "stt",
-      "chosen": "voxtral-small-transcribe-3",
-      "chosenName": "Voxtral Small Transcribe 3",
-      "top3": [
-        "voxtral-small-transcribe-3",
-        "gpt-transcribe"
-      ],
-      "costPerTask": 0.0452,
-      "quality": 90,
-      "elapsedMs": 0.59,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-podcast",
-      "mode": "quality",
-      "task": "stt",
-      "chosen": "gpt-transcribe",
-      "chosenName": "GPT Transcribe",
-      "top3": [
-        "gpt-transcribe",
-        "voxtral-small-transcribe-3"
-      ],
-      "costPerTask": 0.04833,
-      "quality": 94,
-      "elapsedMs": 0.63,
-      "costRegret": 0.06924778761061949,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-noisy-call",
-      "mode": "balanced",
-      "task": "stt",
-      "chosen": "voxtral-small-transcribe-3",
-      "chosenName": "Voxtral Small Transcribe 3",
-      "top3": [
-        "voxtral-small-transcribe-3",
-        "gpt-transcribe"
-      ],
-      "costPerTask": 0.0452,
-      "quality": 90,
-      "elapsedMs": 0.68,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-noisy-call",
-      "mode": "cost",
-      "task": "stt",
-      "chosen": "voxtral-small-transcribe-3",
-      "chosenName": "Voxtral Small Transcribe 3",
-      "top3": [
-        "voxtral-small-transcribe-3",
-        "gpt-transcribe"
-      ],
-      "costPerTask": 0.0452,
-      "quality": 90,
-      "elapsedMs": 0.6,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-noisy-call",
-      "mode": "quality",
-      "task": "stt",
-      "chosen": "gpt-transcribe",
-      "chosenName": "GPT Transcribe",
-      "top3": [
-        "gpt-transcribe",
-        "voxtral-small-transcribe-3"
-      ],
-      "costPerTask": 0.04833,
-      "quality": 94,
-      "elapsedMs": 0.68,
-      "costRegret": 0.06924778761061949,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "music-lofi",
-      "mode": "balanced",
-      "task": "music",
-      "chosen": "lyria-3.5",
-      "chosenName": "Lyria 3.5",
-      "top3": [
-        "lyria-3.5",
-        "minimax-music-3"
-      ],
-      "costPerTask": 0.0904,
-      "quality": 90,
       "elapsedMs": 0.98,
       "costRegret": 0,
       "reasons": [],
       "pass": true
     },
     {
+      "scenario": "tts-warm-narration",
+      "mode": "cost",
+      "task": "tts",
+      "chosen": "voxtral-tts-3",
+      "chosenName": "Voxtral TTS 3",
+      "top3": [
+        "voxtral-tts-3",
+        "eleven-v4"
+      ],
+      "costPerTask": 0.01508,
+      "quality": 88,
+      "elapsedMs": 0.76,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "tts-warm-narration",
+      "mode": "quality",
+      "task": "tts",
+      "chosen": "eleven-v4",
+      "chosenName": "Eleven v4",
+      "top3": [
+        "eleven-v4",
+        "voxtral-tts-3"
+      ],
+      "costPerTask": 0.08488,
+      "quality": 95,
+      "elapsedMs": 1.01,
+      "costRegret": 4.628647214854111,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "tts-cheap-bulk",
+      "mode": "balanced",
+      "task": "tts",
+      "chosen": "voxtral-tts-3",
+      "chosenName": "Voxtral TTS 3",
+      "top3": [
+        "voxtral-tts-3",
+        "eleven-v4"
+      ],
+      "costPerTask": 0.01508,
+      "quality": 88,
+      "elapsedMs": 1.66,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "tts-cheap-bulk",
+      "mode": "cost",
+      "task": "tts",
+      "chosen": "voxtral-tts-3",
+      "chosenName": "Voxtral TTS 3",
+      "top3": [
+        "voxtral-tts-3",
+        "eleven-v4"
+      ],
+      "costPerTask": 0.01508,
+      "quality": 88,
+      "elapsedMs": 1.06,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "tts-cheap-bulk",
+      "mode": "quality",
+      "task": "tts",
+      "chosen": "eleven-v4",
+      "chosenName": "Eleven v4",
+      "top3": [
+        "eleven-v4",
+        "voxtral-tts-3"
+      ],
+      "costPerTask": 0.08488,
+      "quality": 95,
+      "elapsedMs": 1.34,
+      "costRegret": 4.628647214854111,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-podcast",
+      "mode": "balanced",
+      "task": "stt",
+      "chosen": "voxtral-small-transcribe-3",
+      "chosenName": "Voxtral Small Transcribe 3",
+      "top3": [
+        "voxtral-small-transcribe-3",
+        "gpt-transcribe"
+      ],
+      "costPerTask": 0.0452,
+      "quality": 90,
+      "elapsedMs": 1.38,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-podcast",
+      "mode": "cost",
+      "task": "stt",
+      "chosen": "voxtral-small-transcribe-3",
+      "chosenName": "Voxtral Small Transcribe 3",
+      "top3": [
+        "voxtral-small-transcribe-3",
+        "gpt-transcribe"
+      ],
+      "costPerTask": 0.0452,
+      "quality": 90,
+      "elapsedMs": 0.82,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-podcast",
+      "mode": "quality",
+      "task": "stt",
+      "chosen": "gpt-transcribe",
+      "chosenName": "GPT Transcribe",
+      "top3": [
+        "gpt-transcribe",
+        "voxtral-small-transcribe-3"
+      ],
+      "costPerTask": 0.04833,
+      "quality": 94,
+      "elapsedMs": 1.03,
+      "costRegret": 0.06924778761061949,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-noisy-call",
+      "mode": "balanced",
+      "task": "stt",
+      "chosen": "voxtral-small-transcribe-3",
+      "chosenName": "Voxtral Small Transcribe 3",
+      "top3": [
+        "voxtral-small-transcribe-3",
+        "gpt-transcribe"
+      ],
+      "costPerTask": 0.0452,
+      "quality": 90,
+      "elapsedMs": 0.94,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-noisy-call",
+      "mode": "cost",
+      "task": "stt",
+      "chosen": "voxtral-small-transcribe-3",
+      "chosenName": "Voxtral Small Transcribe 3",
+      "top3": [
+        "voxtral-small-transcribe-3",
+        "gpt-transcribe"
+      ],
+      "costPerTask": 0.0452,
+      "quality": 90,
+      "elapsedMs": 0.99,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-noisy-call",
+      "mode": "quality",
+      "task": "stt",
+      "chosen": "gpt-transcribe",
+      "chosenName": "GPT Transcribe",
+      "top3": [
+        "gpt-transcribe",
+        "voxtral-small-transcribe-3"
+      ],
+      "costPerTask": 0.04833,
+      "quality": 94,
+      "elapsedMs": 0.74,
+      "costRegret": 0.06924778761061949,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "music-lofi",
+      "mode": "balanced",
+      "task": "music",
+      "chosen": "lyria-3.5",
+      "chosenName": "Lyria 3.5",
+      "top3": [
+        "lyria-3.5",
+        "minimax-music-3"
+      ],
+      "costPerTask": 0.0904,
+      "quality": 90,
+      "elapsedMs": 1.2,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
       "scenario": "music-lofi",
       "mode": "cost",
       "task": "music",
@@ -1881,7 +1881,7 @@
       ],
       "costPerTask": 0.0904,
       "quality": 90,
-      "elapsedMs": 1.84,
+      "elapsedMs": 1.14,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1898,7 +1898,7 @@
       ],
       "costPerTask": 0.0904,
       "quality": 90,
-      "elapsedMs": 1.49,
+      "elapsedMs": 2.04,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1932,7 +1932,7 @@
       ],
       "costPerTask": 0.0904,
       "quality": 90,
-      "elapsedMs": 1.82,
+      "elapsedMs": 0.86,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1949,7 +1949,7 @@
       ],
       "costPerTask": 0.0904,
       "quality": 90,
-      "elapsedMs": 1.71,
+      "elapsedMs": 1.16,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1967,7 +1967,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 3.71,
+      "elapsedMs": 2.01,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1985,7 +1985,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 3.01,
+      "elapsedMs": 2.53,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -2003,7 +2003,7 @@
       ],
       "costPerTask": 0.84309,
       "quality": 94,
-      "elapsedMs": 1.63,
+      "elapsedMs": 2.23,
       "costRegret": 0.41458053691275176,
       "reasons": [],
       "pass": true
@@ -2021,7 +2021,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.37,
+      "elapsedMs": 2.44,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -2039,7 +2039,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.56,
+      "elapsedMs": 1.69,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -2057,7 +2057,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.28,
+      "elapsedMs": 2.87,
       "costRegret": 0,
       "reasons": [],
       "pass": true

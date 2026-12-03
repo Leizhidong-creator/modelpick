@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://leizhidong-creator.github.io/modelpick/">
-    <img src="assets/social-preview.png" alt="ModelPick — the model router for AI agents" width="100%" />
+    <img src="assets/social-card.png" alt="ModelPick — the model router for AI agents" width="100%" />
   </a>
 </p>
 
@@ -19,9 +19,8 @@
 <p align="center">
   <a href="https://github.com/Leizhidong-creator/modelpick/releases"><img alt="release" src="https://img.shields.io/github/v/release/Leizhidong-creator/modelpick?color=d6b26b&labelColor=08080a" /></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-d6b26b?labelColor=08080a" /></a>
-  <a href="package.json"><img alt="node" src="https://img.shields.io/badge/node-%3E%3D20.11-d6b26b?labelColor=08080a" /></a>
-  <img alt="deps" src="https://img.shields.io/badge/runtime%20deps-0-8fbf9f?labelColor=08080a" />
-  <img alt="tests" src="https://img.shields.io/badge/tests-233%20passing-8fbf9f?labelColor=08080a" />
+  <img alt="tests" src="https://img.shields.io/badge/tests-233%20passing-d6b26b?labelColor=08080a" />
+  <img alt="deps" src="https://img.shields.io/badge/runtime%20deps-0-d6b26b?labelColor=08080a" />
 </p>
 
 <p align="center"><sub>42 models · 20 task nodes · 5 modalities · zero dependencies</sub></p>
@@ -29,7 +28,7 @@
 ---
 
 <p align="center">
-  <img src="assets/readme.gif" alt="ModelPick pricing one node as it runs" width="86%" />
+  <img src="assets/readme-loop.gif" alt="ModelPick pricing one node as it runs" width="86%" />
 </p>
 
 ## What it does

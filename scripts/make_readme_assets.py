@@ -149,57 +149,99 @@ def terminal_still():
 # ---------------------------------------------------------------- loop
 
 def readme_gif():
-    W, H = 1000, 520
-    FPS, HOLD = 12, 8
-    script = [
-        ("$ modelpick pick \"headline image for the launch\"", PAPER, 16, 14),
-        ("", None, 14, 6),
-        ("Image generation · text-in-image required", DIM, 14, 10),
-        ("", None, 14, 6),
-        ("Nano Banana 2.1  ·  Google", PAPER, 17, 12),
-        ("cost  $0.04 per usable image", GOLD, 16, 10),
-        ("vs  GPT Image 2.6  $0.19", DIM, 14, 10),
-        ("", None, 14, 6),
-        ("saved 78% on this node", SAGE, 16, 30),
-    ]
-    frames = []
-    revealed = 0
-    y_positions = []
-    y = 110
-    for body, colour, size, wait in script:
-        y_positions.append(y)
-        y += size + 15
+    """A single, controlled beat: type, pause, reveal, hold, loop."""
+    W, H = 1040, 430
+    FPS = 20
+    PAD = 26
 
-    total_steps = len(script)
-    # reveal one line at a time, then hold, then restart
-    for step in range(total_steps + 1):
-        for _ in range(3 if step < total_steps else HOLD):
-            img = Image.new("RGB", (W, H), INK)
-            d = ImageDraw.Draw(img)
-            d.rectangle([0, 0, W - 1, H - 1], outline=LINE, width=1)
-            d.rectangle([0, 0, W, 38], fill=SURF)
-            d.line([(0, 38), (W, 38)], fill=LINE, width=1)
-            d.text((16, 12), "modelpick — bash", font=f(CONSOLA, 12), fill=DIM2)
-            for i, c in enumerate([DIM2, DIM2, GOLD]):
-                d.ellipse([W - 64 + i * 16, 15, W - 59 + i * 16, 20], fill=c)
-            for idx in range(min(step, total_steps)):
-                body, colour, size, _ = script[idx]
-                if body:
-                    d.text((24, y_positions[idx]), body, font=f(CONSOLA, size), fill=colour)
-            if step >= total_steps:
-                d.text((24, y_positions[-1] + 40), "▌", font=f(CONSOLA, 16), fill=GOLD)
+    command = 'modelpick pick "headline image for the launch"'
+    result = [
+        ("Image generation  ·  text-in-image required", DIM, 15),
+        ("", None, 12),
+        ("Nano Banana 2.1  ·  Google", PAPER, 19),
+        ("cost  $0.04 per usable image", GOLD, 17),
+        ("vs  GPT Image 2.6   $0.19", DIM2, 15),
+        ("", None, 12),
+        ("saved 78% on this node", SAGE, 17),
+    ]
+
+    row_y = []
+    y = 150
+    for body, colour, size in result:
+        row_y.append(y)
+        y += size + 16
+
+    def base():
+        img = Image.new("RGB", (W, H), INK)
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, 0, W - 1, H - 1], outline=LINE, width=1)
+        d.rectangle([0, 0, W, 44], fill=SURF)
+        d.line([(0, 44), (W, 44)], fill=LINE, width=1)
+        d.text((PAD, 15), "modelpick — bash", font=f(CONSOLA, 13), fill=DIM2)
+        for i, c in enumerate([DIM2, DIM2, GOLD]):
+            d.ellipse([W - 84 + i * 20, 18, W - 76 + i * 20, 26], fill=c)
+        d.text((PAD, 78), "$", font=f(CONSOLA, 18), fill=GOLD)
+        return img, d
+
+    frames = []
+
+    # 1. type the command, two characters per frame
+    for n in range(0, len(command) + 1, 2):
+        img, d = base()
+        d.text((PAD + 22, 78), command[:n], font=f(CONSOLA, 18), fill=PAPER)
+        if n < len(command):
+            tail = d.textlength(command[:n], font=f(CONSOLA, 18))
+            d.rectangle([PAD + 24 + tail, 78, PAD + 34 + tail, 100], fill=GOLD)
+        frames.append(img)
+
+    # 2. a short, honest pause — three dots, not a fake spinner
+    for n in range(8):
+        img, d = base()
+        d.text((PAD + 22, 78), command, font=f(CONSOLA, 18), fill=PAPER)
+        dots = "." * (1 + n % 3)
+        d.text((PAD + 22, y - 26), dots, font=f(CONSOLA, 18), fill=DIM2)
+        frames.append(img)
+
+    # 3. results fade in, one line per beat
+    for step in range(1, len(result) + 1):
+        for sub in (0.45, 1.0):
+            img, d = base()
+            d.text((PAD + 22, 78), command, font=f(CONSOLA, 18), fill=PAPER)
+            for idx in range(step):
+                body, colour, size = result[idx]
+                if not body:
+                    continue
+                alpha = sub if idx == step - 1 else 1.0
+                tone = tuple(int(c * alpha) for c in colour)
+                d.text((PAD + 22, row_y[idx]), body, font=f(CONSOLA, size), fill=tone)
             frames.append(img)
 
-    frames[0].save(
-        A / "readme.gif",
+    # 4. hold on the finished frame
+    img, d = base()
+    d.text((PAD + 22, 78), command, font=f(CONSOLA, 18), fill=PAPER)
+    for idx, (body, colour, size) in enumerate(result):
+        if body:
+            d.text((PAD + 22, row_y[idx]), body, font=f(CONSOLA, size), fill=colour)
+    for _ in range(30):
+        frames.append(img)
+
+    # 5. a clean reset beat so the loop does not slam back
+    for n in range(3):
+        frames.append(frames[0])
+
+    pal = frames[0].quantize(colors=48, method=Image.MEDIANCUT)
+    qframes = [fr.quantize(palette=pal, dither=Image.NONE) for fr in frames]
+    qframes[0].save(
+        A / "readme-loop.gif",
         save_all=True,
-        append_images=frames[1:],
+        append_images=qframes[1:],
         duration=int(1000 / FPS),
         loop=0,
         optimize=True,
-        disposal=2,
+        disposal=1,
     )
-    print(f"readme.gif ({len(frames)} frames, {(A / 'readme.gif').stat().st_size / 1024:.0f} KB)")
+    size = (A / "readme-loop.gif").stat().st_size / 1024
+    print(f"readme-loop.gif ({len(frames)} frames, {size:.0f} KB)")
 
 
 # ---------------------------------------------------------------- buttons
@@ -226,5 +268,5 @@ if __name__ == "__main__":
     social_card()
     terminal_still()
     readme_gif()
-    button("btn-site.png", "OPEN THE WEBSITE  ↗", True)
-    button("btn-film.png", "WATCH THE 90s FILM", False)
+    button("btn-site.png", "OPEN THE WEBSITE  →", True)
+    button("btn-film.png", "WATCH THE 78s FILM", False)
