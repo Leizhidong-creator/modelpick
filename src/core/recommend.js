@@ -126,11 +126,16 @@ export function recommend(catalog, input = {}) {
     ...requirements
   };
 
-  const workload = input.workload ?? (input.contextTokens ? { inputTokens: input.contextTokens, requiredContext: input.contextTokens } : undefined);
+  // A asked-for duration is a workload, not just a filter: a 30s clip costs six
+  // times a 5s clip at the same per-second rate, so the units have to follow.
+  const workload = { ...(input.workload ?? (input.contextTokens ? { inputTokens: input.contextTokens, requiredContext: input.contextTokens } : {})) };
+  if (task.modality === 'video' && requirements.minDurationSec != null && workload.units == null) {
+    workload.units = Math.max(requirements.minDurationSec, task.workload?.units ?? 0);
+  }
   const ranked = rankModels(catalog, task, {
     optimize,
     constraints,
-    workload,
+    workload: Object.keys(workload).length ? workload : undefined,
     env: input.env,
     limit: input.topK ?? 3
   });

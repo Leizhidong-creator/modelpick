@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ensureHome, paths, writeJsonAtomic } from './config.js';
+import { ensureHome, hardenPath, paths, writeJsonAtomic } from './config.js';
 import { ModelPickError } from './errors.js';
 
 const SCHEMA_VERSION = 1;
@@ -61,12 +61,18 @@ export function writeSecrets(store) {
     keys: store.keys ?? {}
   };
   writeJsonAtomic(file, payload, { mode: 0o600 });
-  try {
-    fs.chmodSync(file, 0o600);
-  } catch {
-    // Windows may ignore POSIX modes; the user profile is still access-controlled.
-  }
+  // Record whether the file is actually owner-only. On Windows the POSIX mode is
+  // ignored, so this is the only honest answer to "is this protected?".
+  const protectedState = hardenPath(file);
+  lastWriteProtection = protectedState;
   return file;
+}
+
+let lastWriteProtection = { restricted: true, via: 'unknown' };
+
+/** How the most recent secrets write was protected (POSIX mode or a Windows ACL). */
+export function secretsProtection() {
+  return { ...lastWriteProtection };
 }
 
 export function assertEnvName(name) {

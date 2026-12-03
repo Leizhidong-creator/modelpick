@@ -158,10 +158,29 @@ function constraintReasons(model, task, evaluation, constraints) {
   return reasons;
 }
 
+/**
+ * A capability requirement can force a more expensive price tier. Rigging is the
+ * clear case: the rigged+animated asset is a different line item from a plain
+ * textured mesh, so scoring must use that tier or the quote is too low.
+ */
+function requiredVariant(model, constraints) {
+  const variants = model.pricing?.variants;
+  if (!Array.isArray(variants) || !variants.length) return null;
+  if (constraints?.requiresRigging) {
+    const rigged = variants
+      .filter((variant) => /rig/i.test(String(variant.label)))
+      .sort((a, b) => b.amount - a.amount);
+    if (rigged.length) return rigged[0].label;
+  }
+  return null;
+}
+
 export function evaluateModel(model, task, options = {}) {
   const workload = workloadFor(task, options.workload);
+  const forcedVariant = requiredVariant(model, options.constraints ?? {});
+  const pricedWorkload = forcedVariant ? { ...workload, variant: forcedVariant } : workload;
   const quality = qualityFor(model, task);
-  const unitCost = unitCostFor(model, task, workload);
+  const unitCost = unitCostFor(model, task, pricedWorkload);
   const attempts = attemptsFor(quality, options.retryMultiplier);
   const costPerTask = round(unitCost * attempts, 6);
   const latencySec = latencyFor(model, task, workload);

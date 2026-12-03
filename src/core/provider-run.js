@@ -150,9 +150,32 @@ function buildRequest({ model, adapter, messages, system, output, maxTokens }) {
 }
 
 function usageFrom(provider, data) {
-  if (provider === 'anthropic') return { inputTokens: Number(data.usage?.input_tokens ?? 0), outputTokens: Number(data.usage?.output_tokens ?? 0) };
-  if (provider === 'google') return { inputTokens: Number(data.usageMetadata?.promptTokenCount ?? 0), outputTokens: Number(data.usageMetadata?.candidatesTokenCount ?? 0) };
-  return { inputTokens: Number(data.usage?.prompt_tokens ?? 0), outputTokens: Number(data.usage?.completion_tokens ?? 0) };
+  if (provider === 'anthropic') {
+    return {
+      inputTokens: Number(data.usage?.input_tokens ?? 0),
+      outputTokens: Number(data.usage?.output_tokens ?? 0),
+      cachedInputTokens: Number(data.usage?.cache_read_input_tokens ?? 0),
+      reasoningTokens: 0,
+      providerCost: null
+    };
+  }
+  if (provider === 'google') {
+    return {
+      inputTokens: Number(data.usageMetadata?.promptTokenCount ?? 0),
+      outputTokens: Number(data.usageMetadata?.candidatesTokenCount ?? 0),
+      cachedInputTokens: Number(data.usageMetadata?.cachedContentTokenCount ?? 0),
+      reasoningTokens: Number(data.usageMetadata?.thoughtsTokenCount ?? 0),
+      providerCost: null
+    };
+  }
+  return {
+    inputTokens: Number(data.usage?.prompt_tokens ?? 0),
+    outputTokens: Number(data.usage?.completion_tokens ?? 0),
+    cachedInputTokens: Number(data.usage?.prompt_tokens_details?.cached_tokens ?? data.usage?.cache_read_input_tokens ?? 0),
+    reasoningTokens: Number(data.usage?.completion_tokens_details?.reasoning_tokens ?? 0),
+    // OpenRouter reports the real charge; a direct-provider id/price may differ.
+    providerCost: Number.isFinite(Number(data.usage?.cost)) ? Number(data.usage.cost) : null
+  };
 }
 
 function outputFrom(provider, data) {
@@ -265,9 +288,17 @@ export async function runTextModel({ model, prompt, messages, system, context, o
   }
   const usage = usageFrom(adapter.kind, data);
   const price = model.pricing;
-  const cost = price?.unit === 'mtok' && Number.isFinite(price.input) && Number.isFinite(price.output)
-    ? (usage.inputTokens / 1e6) * price.input + (usage.outputTokens / 1e6) * price.output
+  const cachePrice = Number.isFinite(price?.cachedInput) ? price.cachedInput : price?.input;
+  const billedInput = Math.max(0, usage.inputTokens - usage.cachedInputTokens);
+  const computedCost = price?.unit === 'mtok' && Number.isFinite(price.input) && Number.isFinite(price.output)
+    ? (billedInput / 1e6) * price.input
+      + (usage.cachedInputTokens / 1e6) * cachePrice
+      + ((usage.outputTokens + usage.reasoningTokens) / 1e6) * price.output
     : null;
+  // A gateway that reports the settled charge is more accurate than our catalog
+  // price, so it wins; either way the caller gets told which one it is.
+  const cost = usage.providerCost != null ? usage.providerCost : computedCost;
+  const costSource = usage.providerCost != null ? 'provider' : computedCost != null ? 'catalog' : null;
   return {
     requestId: crypto.randomUUID(),
     model: model.slug,

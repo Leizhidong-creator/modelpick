@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 export function modelpickHome() {
   if (process.env.MODELPICK_HOME) return path.resolve(process.env.MODELPICK_HOME);
@@ -23,7 +24,36 @@ export function ensureHome() {
   const { home, backups } = paths();
   fs.mkdirSync(home, { recursive: true, mode: 0o700 });
   fs.mkdirSync(backups, { recursive: true, mode: 0o700 });
+  hardenPath(home);
   return home;
+}
+
+/**
+ * POSIX file modes are advisory on Windows: chmod(0600) succeeds but changes
+ * nothing, so the file keeps whatever ACL it inherited. Where a key file is
+ * written, tighten the ACL explicitly and report whether that worked, instead of
+ * claiming owner-only access we did not get.
+ */
+export function hardenPath(target) {
+  if (process.platform !== 'win32') {
+    try {
+      fs.chmodSync(target, fs.statSync(target).isDirectory() ? 0o700 : 0o600);
+      return { restricted: true, via: 'posix-mode' };
+    } catch (error) {
+      return { restricted: false, via: 'posix-mode', reason: error.message };
+    }
+  }
+  const user = process.env.USERNAME;
+  if (!user) return { restricted: false, via: 'win-acl', reason: 'USERNAME is not set' };
+  try {
+    execFileSync('icacls', [target, '/inheritance:r', '/grant:r', `${user}:F`], {
+      stdio: 'ignore',
+      windowsHide: true
+    });
+    return { restricted: true, via: 'win-acl' };
+  } catch (error) {
+    return { restricted: false, via: 'win-acl', reason: error.message };
+  }
 }
 
 const DEFAULT_CONFIG = {

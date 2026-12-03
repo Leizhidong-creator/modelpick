@@ -3,7 +3,7 @@ import { recommend } from './recommend.js';
 import { ModelPickError } from './errors.js';
 import { runTextModel } from './provider-run.js';
 
-export function chooseRunModel(catalog, { prompt, model, task, provider } = {}) {
+export function chooseRunModel(catalog, { prompt, messages, model, task, provider } = {}) {
   if (model) {
     const found = findModel(catalog, model);
     if (!found) throw new ModelPickError(`Unknown model: ${model}`, { code: 'ERR_UNKNOWN_MODEL', hint: 'Run `modelpick models`.' });
@@ -18,7 +18,12 @@ export function chooseRunModel(catalog, { prompt, model, task, provider } = {}) 
     }
     return candidates[0];
   }
-  const result = recommend(catalog, { query: prompt, task, optimize: 'balanced', topK: 3 });
+  // MCP clients may send only `messages`; routing on an empty prompt would then
+  // fall through to "no task". Use the last user turn as the intent signal.
+  const query = String(prompt ?? '').trim()
+    || [...(Array.isArray(messages) ? messages : [])].reverse().find((message) => message?.role === 'user')?.content
+    || '';
+  const result = recommend(catalog, { query, task, optimize: 'balanced', topK: 3 });
   if (result.error) {
     throw new ModelPickError(result.message ?? 'No eligible model.', { code: result.error, hint: 'Relax the constraints or pass --model.' });
   }
