@@ -67,9 +67,27 @@ function writeFile(file, content, { force = false } = {}) {
     if (current === content) return { file, changed: false, reason: 'unchanged' };
   }
   ensureDir(file);
-  const backup = fs.existsSync(file) ? backupFile(file) : null;
+  // Agent config files can carry other servers' env blocks (and therefore their
+  // keys). Replacing one must never widen its permissions: keep the mode that is
+  // already on disk, and create new files as owner-only.
+  let mode = 0o600;
+  let existed = false;
+  if (fs.existsSync(file)) {
+    existed = true;
+    try {
+      mode = fs.statSync(file).mode & 0o777;
+    } catch {
+      mode = 0o600;
+    }
+  }
+  const backup = existed ? backupFile(file) : null;
   const tmp = `${file}.${process.pid}.tmp`;
-  fs.writeFileSync(tmp, content, { mode: 0o644 });
+  fs.writeFileSync(tmp, content, { mode });
+  try {
+    fs.chmodSync(tmp, mode);
+  } catch {
+    // Windows may ignore POSIX modes.
+  }
   fs.renameSync(tmp, file);
   return { file, changed: true, backup };
 }

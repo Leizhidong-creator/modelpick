@@ -331,17 +331,26 @@ export function plan(catalog, goal, input = {}) {
     };
   });
 
-  const total = results.reduce((sum, step) => sum + (step.stepCost ?? 0), 0);
+  // A step that found no eligible model must not be priced at zero — that makes
+  // an impossible plan look free. The estimate becomes null and the plan is
+  // reported as incomplete until every required step can be routed.
+  const unresolved = results.filter((step) => !step.pick);
+  const blocked = unresolved.filter((step) => !step.optional);
+  const total = unresolved.length ? null : results.reduce((sum, step) => sum + (step.stepCost ?? 0), 0);
   return {
     schemaVersion: SCHEMA_VERSION,
     kind: 'plan',
     goal,
     plan: picked ? { id: picked.id, label: picked.label, blurb: picked.blurb } : { id: 'single-step', label: 'Single step', blurb: goal },
     steps: results,
+    complete: blocked.length === 0,
+    unresolvedSteps: unresolved.map((step) => step.id),
     estimate: {
-      totalCost: Math.round(total * 1e6) / 1e6,
+      totalCost: total == null ? null : Math.round(total * 1e6) / 1e6,
       currency: 'USD',
-      note: 'Sum of per-step cost-per-solved-task estimates; retries included, human review and infrastructure excluded.'
+      note: total == null
+        ? 'At least one step has no eligible model under the current constraints, so no total is quoted.'
+        : 'Sum of per-step cost-per-solved-task estimates; retries included, human review and infrastructure excluded.'
     },
     catalog: { version: catalog.catalogVersion, updatedAt: catalog.updatedAt }
   };

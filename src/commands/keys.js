@@ -149,12 +149,23 @@ export async function runKeyWizard(ctx, providers, rows, io = {}) {
   const s = ctx.style;
   printRows(ctx, rows);
   const known = knownEnvSet(providers);
+  // The readline interface and readHidden() both drive process.stdin. Leaving
+  // readline attached while readHidden() puts the terminal in raw mode makes
+  // readline echo the secret in plain text, so the line reader is torn down for
+  // the duration of every hidden prompt.
   let rl = null;
-  let askLine = io.askLine;
-  if (!askLine) {
+  const openLine = () => {
+    if (io.askLine) return io.askLine;
     rl = readline.createInterface({ input: process.stdin, output: process.stdout });
-    askLine = (question) => ask(rl, question);
-  }
+    return (question) => ask(rl, question);
+  };
+  const closeLine = () => {
+    if (rl) {
+      rl.close();
+      rl = null;
+    }
+  };
+  let askLine = openLine();
   const hidden = io.hidden ?? readHidden;
   try {
     for (;;) {
@@ -172,7 +183,9 @@ export async function runKeyWizard(ctx, providers, rows, io = {}) {
       }
       const env = provider.env[0];
       assertKnownKeyEnv(env, known);
+      closeLine();
       const value = await hidden(`  ${env} (hidden, Enter to skip): `);
+      askLine = openLine();
       if (!value) continue;
       const status = setSecret(env, value);
       console.log(`  ${s.green('✓')} saved ${status.last4} to ~/.modelpick/secrets.json (0600)`);

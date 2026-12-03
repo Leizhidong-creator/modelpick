@@ -22,7 +22,7 @@
   },
   "value": {
     "qualityTolerance": 8,
-    "description": "A value pick is the cheapest model within 6 quality points of the best eligible model. This is price-performance, not the cheapest model."
+    "description": "A value pick is the cheapest model within `qualityTolerance` quality points (currently 8) of the best eligible model. This is price-performance, not the cheapest model."
   },
   "confidence": {
     "highTags": ["frontier", "benchmarked"],

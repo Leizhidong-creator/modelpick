@@ -270,7 +270,12 @@ export function createKeysUiServer({ providers, token, onClose } = {}) {
   const known = knownEnvSet(providers);
   let closed = false;
   const server = http.createServer(async (req, res) => {
-    const url = new URL(req.url, 'http://127.0.0.1');
+    let url;
+    try {
+      url = new URL(req.url, 'http://127.0.0.1');
+    } catch {
+      return json(res, 400, { error: 'bad_request', message: 'Malformed request URL.' });
+    }
     if (!auth(req, url, token)) return json(res, 401, { error: 'unauthorized', message: 'Invalid or missing token.' });
     if (req.method === 'GET' && (url.pathname === '/' || url.pathname === '/keys')) {
       const body = page(providers, token, await checkOllama());

@@ -70,6 +70,24 @@ export function validateCatalog(catalog) {
     } else if (!isFiniteNumber(model.pricing.amount) && !Array.isArray(model.pricing.variants)) {
       fail(`${where}.pricing needs amount or variants for unit ${model.pricing.unit}.`);
     }
+    // A negative or empty price reaches the cost engine as a refund or a free
+    // model, so the catalog refuses it here rather than trusting every source.
+    if (isFiniteNumber(model.pricing.amount) && model.pricing.amount < 0) {
+      fail(`${where}.pricing.amount must be non-negative.`);
+    }
+    if (model.pricing.cachedInput != null && (!isFiniteNumber(model.pricing.cachedInput) || model.pricing.cachedInput < 0)) {
+      fail(`${where}.pricing.cachedInput must be a non-negative number.`);
+    }
+    if (model.pricing.variants != null) {
+      if (!Array.isArray(model.pricing.variants) || model.pricing.variants.length === 0) {
+        fail(`${where}.pricing.variants must be a non-empty array when present.`);
+      }
+      model.pricing.variants.forEach((variant, index) => {
+        if (!isFiniteNumber(variant?.amount) || variant.amount < 0) {
+          fail(`${where}.pricing.variants[${index}].amount must be a non-negative number.`);
+        }
+      });
+    }
     if (!model.quality || !isFiniteNumber(model.quality.overall)) {
       fail(`${where}.quality.overall is required.`);
     }

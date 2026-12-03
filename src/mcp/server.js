@@ -244,7 +244,68 @@ export function createMcpServer({ input = process.stdin, output = process.stdout
   const reply = (id, result) => send({ jsonrpc: '2.0', id, result });
   const fail = (id, code, message, data) => send({ jsonrpc: '2.0', id, error: { code, message, data } });
 
+  function requireString(args, key, { optional = false } = {}) {
+    const value = args[key];
+    if (value == null) {
+      if (optional) return;
+      throw new ModelPickError(`${key} is required.`, { code: 'ERR_INVALID_ARGUMENT', hint: `Pass a string ${key}.` });
+    }
+    if (typeof value !== 'string' || !value.trim()) {
+      throw new ModelPickError(`${key} must be a non-empty string.`, { code: 'ERR_INVALID_ARGUMENT' });
+    }
+  }
+
+  function requireNumber(args, key, { min = -Infinity, max = Infinity, integer = false } = {}) {
+    const value = args[key];
+    if (value == null) return;
+    if (typeof value !== 'number' || !Number.isFinite(value)) {
+      throw new ModelPickError(`${key} must be a finite number.`, { code: 'ERR_INVALID_ARGUMENT' });
+    }
+    if (integer && !Number.isInteger(value)) {
+      throw new ModelPickError(`${key} must be an integer.`, { code: 'ERR_INVALID_ARGUMENT' });
+    }
+    if (value < min || value > max) {
+      throw new ModelPickError(`${key} must be between ${min} and ${max}.`, { code: 'ERR_INVALID_ARGUMENT', details: { [key]: value } });
+    }
+  }
+
+  function validateArgs(name, args) {
+    if (!args || typeof args !== 'object' || Array.isArray(args)) {
+      throw new ModelPickError('Tool arguments must be an object.', { code: 'ERR_INVALID_ARGUMENT' });
+    }
+    switch (name) {
+      case 'pick_model':
+        requireString(args, 'query');
+        requireNumber(args, 'max_cost', { min: 0 });
+        requireNumber(args, 'min_quality', { min: 0, max: 100 });
+        requireNumber(args, 'context_tokens', { min: 0, integer: true });
+        requireNumber(args, 'top_k', { min: 1, max: 5, integer: true });
+        break;
+      case 'get_decision_packet':
+        requireString(args, 'query');
+        requireNumber(args, 'max_cost', { min: 0 });
+        requireNumber(args, 'top_k', { min: 2, max: 5, integer: true });
+        break;
+      case 'plan_workflow':
+        requireString(args, 'goal');
+        requireNumber(args, 'max_cost', { min: 0 });
+        break;
+      case 'compare_models':
+        if (!Array.isArray(args.models) || args.models.length < 2 || args.models.some((item) => typeof item !== 'string')) {
+          throw new ModelPickError('models must be an array of at least two model slugs.', { code: 'ERR_INVALID_ARGUMENT' });
+        }
+        requireString(args, 'task');
+        break;
+      case 'run_model':
+        requireNumber(args, 'max_tokens', { min: 1, max: 32768, integer: true });
+        break;
+      default:
+        break;
+    }
+  }
+
   async function callTool(name, args) {
+    validateArgs(name, args ?? {});
     switch (name) {
       case 'pick_model': {
         const result = recommend(cat, {

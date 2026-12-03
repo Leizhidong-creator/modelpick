@@ -91,7 +91,9 @@ function jsonInstruction(schema) {
 }
 
 function buildRequest({ model, adapter, messages, system, output, maxTokens }) {
-  const apiModel = model.access?.apiModel;
+  // OpenRouter addresses models as "<vendor>/<model>"; the direct provider id is
+  // not interchangeable, so the adapter decides which id goes in the body.
+  const apiModel = adapter.kind === 'openrouter' ? (model.access?.openrouter ?? model.access?.apiModel) : model.access?.apiModel;
   if (!apiModel) throw new ModelPickError(`No API model id for ${model.name}.`, { code: 'ERR_NO_API_MODEL' });
   const wantsJson = output?.format === 'json';
   if (adapter.kind === 'anthropic') {
@@ -116,7 +118,11 @@ function buildRequest({ model, adapter, messages, system, output, maxTokens }) {
       body: {
         ...(systemText ? { systemInstruction: { parts: [{ text: systemText }] } } : {}),
         contents,
-        ...(wantsJson ? { generationConfig: { responseMimeType: 'application/json' } } : {})
+        // The reserve is only a local safety margin unless it is actually sent.
+        generationConfig: {
+          maxOutputTokens: maxTokens,
+          ...(wantsJson ? { responseMimeType: 'application/json' } : {})
+        }
       }
     };
   }
@@ -155,8 +161,15 @@ function outputFrom(provider, data) {
   return data.choices?.[0]?.message?.content ?? '';
 }
 
-function errorMessage(data, text) {
-  return String(data?.error?.message || data?.message || text || '').slice(0, MAX_ERROR);
+/** Strip the request's own key (and anything that looks like one) before an error is shown or returned over MCP. */
+function redact(text, secret) {
+  let out = String(text ?? '');
+  if (secret && String(secret).length >= 6) out = out.split(String(secret)).join('[REDACTED]');
+  return out.replace(/\b(sk-[A-Za-z0-9_-]{8,}|sk-ant-[A-Za-z0-9_-]{8,}|AIza[0-9A-Za-z_-]{20,}|gsk_[A-Za-z0-9]{16,})\b/g, '[REDACTED]');
+}
+
+function errorMessage(data, text, secret) {
+  return redact(data?.error?.message || data?.message || text || '', secret).slice(0, MAX_ERROR);
 }
 
 function validateSchema(value, schema, path = 'output') {
