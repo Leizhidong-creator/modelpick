@@ -1,60 +1,75 @@
 1
 00:00:00,000 --> 00:00:02,645
 Your agent can build almost anything.
+你的 agent，几乎什么都能做。
 
 2
-00:00:03,765 --> 00:00:06,688
+00:00:03,545 --> 00:00:06,468
 But it still sends every step through one model.
+但它把每一步，都交给同一个模型。
 
 3
-00:00:07,758 --> 00:00:14,073
+00:00:07,268 --> 00:00:13,583
 A frontier model to classify a ticket. To draft a caption. To make a barrel prop.
+分类工单用旗舰模型，写文案也用，连一个木桶道具也是。
 
 4
-00:00:15,043 --> 00:00:18,520
+00:00:14,383 --> 00:00:17,860
 Most of that spend never needed a frontier model.
+这些开销里，大部分根本不需要旗舰模型。
 
 5
-00:00:19,690 --> 00:00:25,727
+00:00:18,760 --> 00:00:24,797
 ModelPick asks a different question at every node. Which model actually solves this one?
+ModelPick 在每个节点换一个问题：哪个模型真的能解决这一步？
 
 6
-00:00:26,647 --> 00:00:29,954
+00:00:25,597 --> 00:00:28,904
 Not the cheapest. The cheapest that still solves it.
+不是最便宜的，而是能解决它里面最便宜的。
 
 7
-00:00:30,924 --> 00:00:36,001
+00:00:29,704 --> 00:00:34,781
 Cost per solved task. Unit price, times the attempts it really takes.
+每次解决成本：单价，乘以实际需要的尝试次数。
 
 8
-00:00:37,021 --> 00:00:41,203
+00:00:35,631 --> 00:00:39,813
 Forty two models. Five modalities. Twenty task nodes.
+42 个模型，5 种模态，20 个任务节点。
 
 9
-00:00:42,223 --> 00:00:47,215
+00:00:40,613 --> 00:00:45,605
 Constraints come first. Text in the image. Rigging. A thirty second take.
+先过硬约束：图里要有文字、模型要能绑定骨骼、片段要三十秒。
 
 10
-00:00:48,235 --> 00:00:51,307
+00:00:46,405 --> 00:00:49,477
 Then the price. Then the key, and the endpoint.
+然后才看价格，再看密钥和接入点。
 
 11
-00:00:52,377 --> 00:00:59,801
+00:00:50,327 --> 00:00:57,751
 For a launch video, it plans the whole pipeline. Five models, one budget, before a single frame renders.
+做一支发布视频，它会把整条流水线规划好：五个模型，一个预算，在渲染第一帧之前。
 
 12
-00:01:00,871 --> 00:01:04,135
+00:00:58,601 --> 00:01:01,865
 Every number is dated, and says where it came from.
+每一个数字都有日期，也写明了出处。
 
 13
-00:01:05,155 --> 00:01:07,544
+00:01:02,665 --> 00:01:05,054
 Where a score is a guess, it says so.
+哪一项是估的，就标明是估的。
 
 14
-00:01:08,564 --> 00:01:11,935
+00:01:05,854 --> 00:01:09,225
 That is the difference between a router and a price list.
+这就是路由器和一张价目表的区别。
 
 15
-00:01:13,055 --> 00:01:15,977
+00:01:10,075 --> 00:01:12,997
 ModelPick. Pick the model. Show the price.
+ModelPick：选对模型，看见价格。
 

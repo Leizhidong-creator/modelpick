@@ -2,6 +2,21 @@
 
 All notable changes to ModelPick are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
+## [0.3.3] — 2026-12-03
+
+### Changed
+
+- **The film is re-shot a second time, and this time it is not slides.** The previous cut put one sentence on a black screen, one after another, with no captions — it read as a deck being narrated.
+  - **Paper, not black.** Warm ground with grain and a soft vignette. Dark now appears once, for the command box, so contrast means something.
+  - **Motion carries the argument.** Task cards fly in and price themselves; a spend bar grows and splits 86/14 with the waste hatched in rust; the cost formula builds line by line; a four-node pipeline draws and totals; constraints strike models out and the surviving count drops; every source row slides in with its read date.
+  - **Bilingual subtitles are burned in.** English and 中文 on a translucent band, so the film works muted.
+  - Still the same voice: Kokoro `am_michael` at 0.93. Still ~75 seconds.
+
+### Fixed
+
+- A node dot could invert its own geometry at small radii and crash the renderer mid-film.
+- The survivor counter overlapped its own label, and the label was clipped at the right margin.
+
 ## [0.3.2] — 2026-12-03
 
 ### Fixed

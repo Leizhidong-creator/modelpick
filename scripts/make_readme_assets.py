@@ -269,4 +269,4 @@ if __name__ == "__main__":
     terminal_still()
     readme_gif()
     button("btn-site.png", "OPEN THE WEBSITE  →", True)
-    button("btn-film.png", "WATCH THE 78s FILM", False)
+    button("btn-film.png", "WATCH THE FILM", False)
