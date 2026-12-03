@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T02:54:28.204Z",
+  "generatedAt": "2026-12-03T03:41:32.039Z",
   "catalogVersion": "2026.11.19",
   "scenarios": 39,
   "runs": 115,
@@ -10,7 +10,7 @@
     "top3": 1,
     "constraintPass": 1,
     "medianCostRegret": 0,
-    "p95Ms": 10.7,
+    "p95Ms": 13.2,
     "priceStability": 1
   },
   "thresholds": {
@@ -38,7 +38,7 @@
       ],
       "costPerTask": 0.174245,
       "quality": 87.3,
-      "elapsedMs": 11.31,
+      "elapsedMs": 10.56,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -56,7 +56,7 @@
       ],
       "costPerTask": 0.174245,
       "quality": 87.3,
-      "elapsedMs": 4.73,
+      "elapsedMs": 6.89,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -74,7 +74,7 @@
       ],
       "costPerTask": 0.174245,
       "quality": 87.3,
-      "elapsedMs": 4.02,
+      "elapsedMs": 5.14,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -92,7 +92,7 @@
       ],
       "costPerTask": 0.13152,
       "quality": 85.53,
-      "elapsedMs": 5.17,
+      "elapsedMs": 11.56,
       "costRegret": 0.009254569731571318,
       "reasons": [],
       "pass": true
@@ -110,7 +110,7 @@
       ],
       "costPerTask": 0.130314,
       "quality": 86.16,
-      "elapsedMs": 4.13,
+      "elapsedMs": 13.17,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -128,7 +128,7 @@
       ],
       "costPerTask": 0.13152,
       "quality": 85.53,
-      "elapsedMs": 4.28,
+      "elapsedMs": 12.08,
       "costRegret": 0.009254569731571318,
       "reasons": [],
       "pass": true
@@ -146,7 +146,7 @@
       ],
       "costPerTask": 0.087772,
       "quality": 85.29,
-      "elapsedMs": 10.2,
+      "elapsedMs": 6.53,
       "costRegret": 0.0075301896322145625,
       "reasons": [],
       "pass": true
@@ -164,7 +164,7 @@
       ],
       "costPerTask": 0.087116,
       "quality": 85.81,
-      "elapsedMs": 10.7,
+      "elapsedMs": 11.05,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -182,7 +182,7 @@
       ],
       "costPerTask": 0.319939,
       "quality": 91.78,
-      "elapsedMs": 4.17,
+      "elapsedMs": 7.98,
       "costRegret": 2.672563019422379,
       "reasons": [],
       "pass": true
@@ -200,7 +200,7 @@
       ],
       "costPerTask": 0.193481,
       "quality": 86.32,
-      "elapsedMs": 5.13,
+      "elapsedMs": 4.76,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -218,7 +218,7 @@
       ],
       "costPerTask": 0.193481,
       "quality": 86.32,
-      "elapsedMs": 13.21,
+      "elapsedMs": 18.73,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -236,7 +236,7 @@
       ],
       "costPerTask": 0.193481,
       "quality": 86.32,
-      "elapsedMs": 7.09,
+      "elapsedMs": 9.58,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -254,7 +254,7 @@
       ],
       "costPerTask": 0.068558,
       "quality": 86.71,
-      "elapsedMs": 4.57,
+      "elapsedMs": 9.26,
       "costRegret": 0.023421755810655285,
       "reasons": [],
       "pass": true
@@ -272,7 +272,7 @@
       ],
       "costPerTask": 0.066989,
       "quality": 88.44,
-      "elapsedMs": 14.95,
+      "elapsedMs": 8.15,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -290,7 +290,7 @@
       ],
       "costPerTask": 0.066989,
       "quality": 88.44,
-      "elapsedMs": 4.57,
+      "elapsedMs": 5.73,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -308,7 +308,7 @@
       ],
       "costPerTask": 0.64701,
       "quality": 86.42,
-      "elapsedMs": 4.84,
+      "elapsedMs": 23.11,
       "costRegret": 0.3694144838212634,
       "reasons": [],
       "pass": true
@@ -326,7 +326,7 @@
       ],
       "costPerTask": 0.472472,
       "quality": 80.02,
-      "elapsedMs": 5.22,
+      "elapsedMs": 7.52,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -344,7 +344,7 @@
       ],
       "costPerTask": 0.80808,
       "quality": 91.41,
-      "elapsedMs": 4.48,
+      "elapsedMs": 10.02,
       "costRegret": 0.7103235747303545,
       "reasons": [],
       "pass": true
@@ -362,7 +362,7 @@
       ],
       "costPerTask": 0.163834,
       "quality": 80.57,
-      "elapsedMs": 4.74,
+      "elapsedMs": 6.64,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -380,7 +380,7 @@
       ],
       "costPerTask": 0.163834,
       "quality": 80.57,
-      "elapsedMs": 9.45,
+      "elapsedMs": 30.04,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -398,7 +398,7 @@
       ],
       "costPerTask": 0.291288,
       "quality": 88.96,
-      "elapsedMs": 6.37,
+      "elapsedMs": 6.4,
       "costRegret": 0.7779459697010387,
       "reasons": [],
       "pass": true
@@ -416,7 +416,7 @@
       ],
       "costPerTask": 0.03566,
       "quality": 87.92,
-      "elapsedMs": 4.83,
+      "elapsedMs": 11.72,
       "costRegret": 0.8211531586742248,
       "reasons": [],
       "pass": true
@@ -434,7 +434,7 @@
       ],
       "costPerTask": 0.019581,
       "quality": 81.24,
-      "elapsedMs": 5.99,
+      "elapsedMs": 10.65,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -452,7 +452,7 @@
       ],
       "costPerTask": 0.03566,
       "quality": 87.92,
-      "elapsedMs": 4.26,
+      "elapsedMs": 24.68,
       "costRegret": 0.8211531586742248,
       "reasons": [],
       "pass": true
@@ -470,7 +470,7 @@
       ],
       "costPerTask": 0.030912,
       "quality": 80.55,
-      "elapsedMs": 3.81,
+      "elapsedMs": 13.58,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -488,7 +488,7 @@
       ],
       "costPerTask": 0.030912,
       "quality": 80.55,
-      "elapsedMs": 10.08,
+      "elapsedMs": 12.42,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -506,7 +506,7 @@
       ],
       "costPerTask": 0.205248,
       "quality": 94.4,
-      "elapsedMs": 10.25,
+      "elapsedMs": 7.18,
       "costRegret": 5.639751552795032,
       "reasons": [],
       "pass": true
@@ -524,7 +524,7 @@
       ],
       "costPerTask": 0.006569,
       "quality": 62.41,
-      "elapsedMs": 5.01,
+      "elapsedMs": 9.55,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -542,7 +542,7 @@
       ],
       "costPerTask": 0.006569,
       "quality": 62.41,
-      "elapsedMs": 6.45,
+      "elapsedMs": 8.62,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -560,7 +560,7 @@
       ],
       "costPerTask": 0.0008,
       "quality": 70.91,
-      "elapsedMs": 4.41,
+      "elapsedMs": 12.2,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -578,7 +578,7 @@
       ],
       "costPerTask": 0.0008,
       "quality": 70.91,
-      "elapsedMs": 9.06,
+      "elapsedMs": 6.3,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -596,7 +596,7 @@
       ],
       "costPerTask": 0.145436,
       "quality": 85.7,
-      "elapsedMs": 6.18,
+      "elapsedMs": 11.03,
       "costRegret": 0.009278343361161456,
       "reasons": [],
       "pass": true
@@ -614,7 +614,7 @@
       ],
       "costPerTask": 0.144099,
       "quality": 86.34,
-      "elapsedMs": 6.46,
+      "elapsedMs": 11.52,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -632,7 +632,7 @@
       ],
       "costPerTask": 0.145436,
       "quality": 85.7,
-      "elapsedMs": 11.84,
+      "elapsedMs": 11.63,
       "costRegret": 0.009278343361161456,
       "reasons": [],
       "pass": true
@@ -650,7 +650,7 @@
       ],
       "costPerTask": 0.080992,
       "quality": 91.31,
-      "elapsedMs": 9.51,
+      "elapsedMs": 10.24,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -668,7 +668,7 @@
       ],
       "costPerTask": 0.080992,
       "quality": 91.31,
-      "elapsedMs": 12.5,
+      "elapsedMs": 11.16,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -686,7 +686,7 @@
       ],
       "costPerTask": 0.080992,
       "quality": 91.31,
-      "elapsedMs": 8.86,
+      "elapsedMs": 5.62,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -704,7 +704,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.08,
+      "elapsedMs": 2.4,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -722,7 +722,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 0.91,
+      "elapsedMs": 1.53,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -740,7 +740,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 0.92,
+      "elapsedMs": 2.03,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -758,7 +758,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 1.2,
+      "elapsedMs": 1.67,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -776,7 +776,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 1.27,
+      "elapsedMs": 1.12,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -784,132 +784,6 @@
     {
       "scenario": "image-headline-text",
       "mode": "quality",
-      "task": "image-gen",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "gpt-image-2",
-        "nano-banana-pro"
-      ],
-      "costPerTask": 0.0336,
-      "quality": 90.65,
-      "elapsedMs": 2.17,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-remove-bg",
-      "mode": "balanced",
-      "task": "image-edit",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036187,
-      "quality": 93.8,
-      "elapsedMs": 1.96,
-      "costRegret": 0.08376759508834962,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-remove-bg",
-      "mode": "cost",
-      "task": "image-edit",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "nano-banana-2.1",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.03339,
-      "quality": 91.2,
-      "elapsedMs": 1.48,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-remove-bg",
-      "mode": "quality",
-      "task": "image-edit",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036187,
-      "quality": 93.8,
-      "elapsedMs": 1.02,
-      "costRegret": 0.08376759508834962,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-recolor-jacket",
-      "mode": "balanced",
-      "task": "image-edit",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036187,
-      "quality": 93.8,
-      "elapsedMs": 1.1,
-      "costRegret": 0.08376759508834962,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-recolor-jacket",
-      "mode": "cost",
-      "task": "image-edit",
-      "chosen": "seedream-5.5",
-      "chosenName": "Seedream 5.5",
-      "top3": [
-        "seedream-5.5",
-        "nano-banana-2.1",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.03339,
-      "quality": 91.2,
-      "elapsedMs": 1.03,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-recolor-jacket",
-      "mode": "quality",
-      "task": "image-edit",
-      "chosen": "nano-banana-2.1",
-      "chosenName": "Nano Banana 2.1",
-      "top3": [
-        "nano-banana-2.1",
-        "seedream-5.5",
-        "gpt-image-2"
-      ],
-      "costPerTask": 0.036187,
-      "quality": 93.8,
-      "elapsedMs": 0.97,
-      "costRegret": 0.08376759508834962,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "image-4k-chinese-poster",
-      "mode": "balanced",
       "task": "image-gen",
       "chosen": "seedream-5.5",
       "chosenName": "Seedream 5.5",
@@ -926,6 +800,132 @@
       "pass": true
     },
     {
+      "scenario": "image-remove-bg",
+      "mode": "balanced",
+      "task": "image-edit",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036187,
+      "quality": 93.8,
+      "elapsedMs": 1.29,
+      "costRegret": 0.08376759508834962,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-remove-bg",
+      "mode": "cost",
+      "task": "image-edit",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "nano-banana-2.1",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.03339,
+      "quality": 91.2,
+      "elapsedMs": 1.04,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-remove-bg",
+      "mode": "quality",
+      "task": "image-edit",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036187,
+      "quality": 93.8,
+      "elapsedMs": 1.8,
+      "costRegret": 0.08376759508834962,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-recolor-jacket",
+      "mode": "balanced",
+      "task": "image-edit",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036187,
+      "quality": 93.8,
+      "elapsedMs": 1.26,
+      "costRegret": 0.08376759508834962,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-recolor-jacket",
+      "mode": "cost",
+      "task": "image-edit",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "nano-banana-2.1",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.03339,
+      "quality": 91.2,
+      "elapsedMs": 3.24,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-recolor-jacket",
+      "mode": "quality",
+      "task": "image-edit",
+      "chosen": "nano-banana-2.1",
+      "chosenName": "Nano Banana 2.1",
+      "top3": [
+        "nano-banana-2.1",
+        "seedream-5.5",
+        "gpt-image-2"
+      ],
+      "costPerTask": 0.036187,
+      "quality": 93.8,
+      "elapsedMs": 3.52,
+      "costRegret": 0.08376759508834962,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "image-4k-chinese-poster",
+      "mode": "balanced",
+      "task": "image-gen",
+      "chosen": "seedream-5.5",
+      "chosenName": "Seedream 5.5",
+      "top3": [
+        "seedream-5.5",
+        "gpt-image-2",
+        "nano-banana-pro"
+      ],
+      "costPerTask": 0.0336,
+      "quality": 90.65,
+      "elapsedMs": 3.3,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
       "scenario": "image-4k-chinese-poster",
       "mode": "cost",
       "task": "image-gen",
@@ -938,7 +938,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 0.89,
+      "elapsedMs": 3.72,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -956,7 +956,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 0.9,
+      "elapsedMs": 2.83,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -974,7 +974,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.12,
+      "elapsedMs": 1.62,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -992,7 +992,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 0.91,
+      "elapsedMs": 1.13,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1010,7 +1010,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.06,
+      "elapsedMs": 1.04,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1028,7 +1028,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 1.02,
+      "elapsedMs": 1.28,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1046,7 +1046,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 3.64,
+      "elapsedMs": 1.24,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1064,7 +1064,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 3.98,
+      "elapsedMs": 1.16,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1082,7 +1082,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 2.57,
+      "elapsedMs": 1.04,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1100,7 +1100,7 @@
       ],
       "costPerTask": 0.0336,
       "quality": 90.65,
-      "elapsedMs": 1.54,
+      "elapsedMs": 0.92,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1118,7 +1118,7 @@
       ],
       "costPerTask": 0.036254,
       "quality": 93.65,
-      "elapsedMs": 4.31,
+      "elapsedMs": 1.19,
       "costRegret": 0.07898809523809534,
       "reasons": [],
       "pass": true
@@ -1136,7 +1136,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 4,
+      "elapsedMs": 2.27,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1154,7 +1154,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 1.74,
+      "elapsedMs": 1.72,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1172,7 +1172,7 @@
       ],
       "costPerTask": 0.84309,
       "quality": 94,
-      "elapsedMs": 1.23,
+      "elapsedMs": 1.1,
       "costRegret": 0.41458053691275176,
       "reasons": [],
       "pass": true
@@ -1189,7 +1189,7 @@
       ],
       "costPerTask": 15.43872,
       "quality": 93,
-      "elapsedMs": 1.2,
+      "elapsedMs": 1.33,
       "costRegret": 17.31206632743835,
       "reasons": [],
       "pass": true
@@ -1206,7 +1206,7 @@
       ],
       "costPerTask": 5.05854,
       "quality": 94,
-      "elapsedMs": 1.36,
+      "elapsedMs": 1.57,
       "costRegret": 5,
       "reasons": [],
       "pass": true
@@ -1223,7 +1223,7 @@
       ],
       "costPerTask": 5.05854,
       "quality": 94,
-      "elapsedMs": 1.2,
+      "elapsedMs": 1.27,
       "costRegret": 5,
       "reasons": [],
       "pass": true
@@ -1241,7 +1241,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 1.34,
+      "elapsedMs": 1.83,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1259,7 +1259,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 0.97,
+      "elapsedMs": 1.24,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1277,7 +1277,7 @@
       ],
       "costPerTask": 0.84309,
       "quality": 94,
-      "elapsedMs": 0.85,
+      "elapsedMs": 0.99,
       "costRegret": 0.41458053691275176,
       "reasons": [],
       "pass": true
@@ -1294,7 +1294,7 @@
       ],
       "costPerTask": 2.29,
       "quality": 89,
-      "elapsedMs": 1.67,
+      "elapsedMs": 1.16,
       "costRegret": 1.7161987450924574,
       "reasons": [],
       "pass": true
@@ -1311,7 +1311,7 @@
       ],
       "costPerTask": 2.29,
       "quality": 89,
-      "elapsedMs": 2.32,
+      "elapsedMs": 1.02,
       "costRegret": 1.7161987450924574,
       "reasons": [],
       "pass": true
@@ -1328,7 +1328,7 @@
       ],
       "costPerTask": 2.57312,
       "quality": 93,
-      "elapsedMs": 3.32,
+      "elapsedMs": 1.03,
       "costRegret": 2.0520110545730583,
       "reasons": [],
       "pass": true
@@ -1344,7 +1344,7 @@
       ],
       "costPerTask": 5.14624,
       "quality": 93,
-      "elapsedMs": 1.59,
+      "elapsedMs": 1.16,
       "costRegret": 5.104022109146117,
       "reasons": [],
       "pass": true
@@ -1360,7 +1360,7 @@
       ],
       "costPerTask": 5.14624,
       "quality": 93,
-      "elapsedMs": 0.91,
+      "elapsedMs": 1.1,
       "costRegret": 5.104022109146117,
       "reasons": [],
       "pass": true
@@ -1376,7 +1376,7 @@
       ],
       "costPerTask": 5.14624,
       "quality": 93,
-      "elapsedMs": 1.2,
+      "elapsedMs": 3.43,
       "costRegret": 5.104022109146117,
       "reasons": [],
       "pass": true
@@ -1394,7 +1394,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 2.56,
+      "elapsedMs": 5.29,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1412,7 +1412,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.03,
+      "elapsedMs": 5.21,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1430,7 +1430,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.14,
+      "elapsedMs": 5.06,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1447,7 +1447,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.46,
+      "elapsedMs": 2.83,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1464,7 +1464,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 2.1,
+      "elapsedMs": 1.45,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1481,7 +1481,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 2.85,
+      "elapsedMs": 1.15,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1499,7 +1499,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.79,
+      "elapsedMs": 0.99,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1517,7 +1517,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.87,
+      "elapsedMs": 1,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1535,7 +1535,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 3.56,
+      "elapsedMs": 0.97,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1553,7 +1553,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 4.18,
+      "elapsedMs": 0.99,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1571,7 +1571,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.96,
+      "elapsedMs": 1.26,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1589,7 +1589,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.69,
+      "elapsedMs": 0.97,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1607,7 +1607,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.39,
+      "elapsedMs": 3.31,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1625,7 +1625,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.07,
+      "elapsedMs": 1.61,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1643,7 +1643,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 1.07,
+      "elapsedMs": 1.35,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1660,7 +1660,7 @@
       ],
       "costPerTask": 0.01508,
       "quality": 88,
-      "elapsedMs": 0.9,
+      "elapsedMs": 1.67,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1677,7 +1677,7 @@
       ],
       "costPerTask": 0.01508,
       "quality": 88,
-      "elapsedMs": 0.5,
+      "elapsedMs": 0.68,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1694,7 +1694,7 @@
       ],
       "costPerTask": 0.08488,
       "quality": 95,
-      "elapsedMs": 0.48,
+      "elapsedMs": 0.67,
       "costRegret": 4.628647214854111,
       "reasons": [],
       "pass": true
@@ -1711,7 +1711,7 @@
       ],
       "costPerTask": 0.01508,
       "quality": 88,
-      "elapsedMs": 0.57,
+      "elapsedMs": 0.85,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1728,7 +1728,7 @@
       ],
       "costPerTask": 0.01508,
       "quality": 88,
-      "elapsedMs": 0.52,
+      "elapsedMs": 0.53,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1745,64 +1745,13 @@
       ],
       "costPerTask": 0.08488,
       "quality": 95,
-      "elapsedMs": 0.51,
-      "costRegret": 4.628647214854111,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-podcast",
-      "mode": "balanced",
-      "task": "stt",
-      "chosen": "voxtral-small-transcribe-3",
-      "chosenName": "Voxtral Small Transcribe 3",
-      "top3": [
-        "voxtral-small-transcribe-3",
-        "gpt-transcribe"
-      ],
-      "costPerTask": 0.0452,
-      "quality": 90,
-      "elapsedMs": 1.18,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-podcast",
-      "mode": "cost",
-      "task": "stt",
-      "chosen": "voxtral-small-transcribe-3",
-      "chosenName": "Voxtral Small Transcribe 3",
-      "top3": [
-        "voxtral-small-transcribe-3",
-        "gpt-transcribe"
-      ],
-      "costPerTask": 0.0452,
-      "quality": 90,
-      "elapsedMs": 0.73,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "stt-podcast",
-      "mode": "quality",
-      "task": "stt",
-      "chosen": "gpt-transcribe",
-      "chosenName": "GPT Transcribe",
-      "top3": [
-        "gpt-transcribe",
-        "voxtral-small-transcribe-3"
-      ],
-      "costPerTask": 0.04833,
-      "quality": 94,
       "elapsedMs": 0.63,
-      "costRegret": 0.06924778761061949,
+      "costRegret": 4.628647214854111,
       "reasons": [],
       "pass": true
     },
     {
-      "scenario": "stt-noisy-call",
+      "scenario": "stt-podcast",
       "mode": "balanced",
       "task": "stt",
       "chosen": "voxtral-small-transcribe-3",
@@ -1813,13 +1762,13 @@
       ],
       "costPerTask": 0.0452,
       "quality": 90,
-      "elapsedMs": 0.6,
+      "elapsedMs": 0.8,
       "costRegret": 0,
       "reasons": [],
       "pass": true
     },
     {
-      "scenario": "stt-noisy-call",
+      "scenario": "stt-podcast",
       "mode": "cost",
       "task": "stt",
       "chosen": "voxtral-small-transcribe-3",
@@ -1830,13 +1779,13 @@
       ],
       "costPerTask": 0.0452,
       "quality": 90,
-      "elapsedMs": 1.06,
+      "elapsedMs": 0.74,
       "costRegret": 0,
       "reasons": [],
       "pass": true
     },
     {
-      "scenario": "stt-noisy-call",
+      "scenario": "stt-podcast",
       "mode": "quality",
       "task": "stt",
       "chosen": "gpt-transcribe",
@@ -1853,7 +1802,109 @@
       "pass": true
     },
     {
+      "scenario": "stt-noisy-call",
+      "mode": "balanced",
+      "task": "stt",
+      "chosen": "voxtral-small-transcribe-3",
+      "chosenName": "Voxtral Small Transcribe 3",
+      "top3": [
+        "voxtral-small-transcribe-3",
+        "gpt-transcribe"
+      ],
+      "costPerTask": 0.0452,
+      "quality": 90,
+      "elapsedMs": 0.68,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-noisy-call",
+      "mode": "cost",
+      "task": "stt",
+      "chosen": "voxtral-small-transcribe-3",
+      "chosenName": "Voxtral Small Transcribe 3",
+      "top3": [
+        "voxtral-small-transcribe-3",
+        "gpt-transcribe"
+      ],
+      "costPerTask": 0.0452,
+      "quality": 90,
+      "elapsedMs": 0.51,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "stt-noisy-call",
+      "mode": "quality",
+      "task": "stt",
+      "chosen": "gpt-transcribe",
+      "chosenName": "GPT Transcribe",
+      "top3": [
+        "gpt-transcribe",
+        "voxtral-small-transcribe-3"
+      ],
+      "costPerTask": 0.04833,
+      "quality": 94,
+      "elapsedMs": 0.69,
+      "costRegret": 0.06924778761061949,
+      "reasons": [],
+      "pass": true
+    },
+    {
       "scenario": "music-lofi",
+      "mode": "balanced",
+      "task": "music",
+      "chosen": "lyria-3.5",
+      "chosenName": "Lyria 3.5",
+      "top3": [
+        "lyria-3.5",
+        "minimax-music-3"
+      ],
+      "costPerTask": 0.0904,
+      "quality": 90,
+      "elapsedMs": 0.75,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "music-lofi",
+      "mode": "cost",
+      "task": "music",
+      "chosen": "lyria-3.5",
+      "chosenName": "Lyria 3.5",
+      "top3": [
+        "lyria-3.5",
+        "minimax-music-3"
+      ],
+      "costPerTask": 0.0904,
+      "quality": 90,
+      "elapsedMs": 0.69,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "music-lofi",
+      "mode": "quality",
+      "task": "music",
+      "chosen": "lyria-3.5",
+      "chosenName": "Lyria 3.5",
+      "top3": [
+        "lyria-3.5",
+        "minimax-music-3"
+      ],
+      "costPerTask": 0.0904,
+      "quality": 90,
+      "elapsedMs": 0.61,
+      "costRegret": 0,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "scenario": "music-brand-song",
       "mode": "balanced",
       "task": "music",
       "chosen": "lyria-3.5",
@@ -1870,57 +1921,6 @@
       "pass": true
     },
     {
-      "scenario": "music-lofi",
-      "mode": "cost",
-      "task": "music",
-      "chosen": "lyria-3.5",
-      "chosenName": "Lyria 3.5",
-      "top3": [
-        "lyria-3.5",
-        "minimax-music-3"
-      ],
-      "costPerTask": 0.0904,
-      "quality": 90,
-      "elapsedMs": 0.51,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "music-lofi",
-      "mode": "quality",
-      "task": "music",
-      "chosen": "lyria-3.5",
-      "chosenName": "Lyria 3.5",
-      "top3": [
-        "lyria-3.5",
-        "minimax-music-3"
-      ],
-      "costPerTask": 0.0904,
-      "quality": 90,
-      "elapsedMs": 0.64,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
-      "scenario": "music-brand-song",
-      "mode": "balanced",
-      "task": "music",
-      "chosen": "lyria-3.5",
-      "chosenName": "Lyria 3.5",
-      "top3": [
-        "lyria-3.5",
-        "minimax-music-3"
-      ],
-      "costPerTask": 0.0904,
-      "quality": 90,
-      "elapsedMs": 0.57,
-      "costRegret": 0,
-      "reasons": [],
-      "pass": true
-    },
-    {
       "scenario": "music-brand-song",
       "mode": "cost",
       "task": "music",
@@ -1932,7 +1932,7 @@
       ],
       "costPerTask": 0.0904,
       "quality": 90,
-      "elapsedMs": 0.46,
+      "elapsedMs": 0.62,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1949,7 +1949,7 @@
       ],
       "costPerTask": 0.0904,
       "quality": 90,
-      "elapsedMs": 0.48,
+      "elapsedMs": 0.61,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1967,7 +1967,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 0.89,
+      "elapsedMs": 1.15,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -1985,7 +1985,7 @@
       ],
       "costPerTask": 0.596,
       "quality": 86,
-      "elapsedMs": 0.75,
+      "elapsedMs": 1.01,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -2003,7 +2003,7 @@
       ],
       "costPerTask": 0.84309,
       "quality": 94,
-      "elapsedMs": 0.74,
+      "elapsedMs": 4.27,
       "costRegret": 0.41458053691275176,
       "reasons": [],
       "pass": true
@@ -2021,7 +2021,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 0.93,
+      "elapsedMs": 6.82,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -2039,7 +2039,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 0.74,
+      "elapsedMs": 3.48,
       "costRegret": 0,
       "reasons": [],
       "pass": true
@@ -2057,7 +2057,7 @@
       ],
       "costPerTask": 0.2148,
       "quality": 94,
-      "elapsedMs": 0.84,
+      "elapsedMs": 3.48,
       "costRegret": 0,
       "reasons": [],
       "pass": true

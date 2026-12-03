@@ -310,6 +310,7 @@ export async function runTextModel({ model, prompt, messages, system, context, o
     data: parsed,
     usage,
     cost: cost === null ? null : Math.round(cost * 1e6) / 1e6,
+    costSource,
     keySource: adapter.key.env,
     context: { estimatedInputTokens, inputBudget: budget, outputReserved: outputReserve, contextWindow, truncated: false }
   };
