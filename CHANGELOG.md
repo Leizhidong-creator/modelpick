@@ -2,6 +2,18 @@
 
 All notable changes to ModelPick are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
+## [0.3.1] — 2026-12-03
+
+### Changed
+
+- **The intro film is re-shot.** Same voice (Kokoro `am_michael`, 0.93), new script for the 0.3 catalog, and the gold "Instrument" palette instead of the old teal. 78 seconds. The old cut described features that no longer exist.
+- **README rebuilt for scanning, not reading.** The banner is a clickable link to the site, followed by two buttons, a live terminal loop, and roughly a third of the previous word count.
+- **README and site art regenerated.** Social card, CLI still, and the loop are all produced by `scripts/make_readme_assets.py` in the same palette as the film and the site, so the three no longer disagree.
+
+### Added
+
+- `scripts/make_film.py` — the film is reproducible: script, voice, palette, and frame layout are all in one file.
+
 ## [0.3.0] — 2026-12-03
 
 ### Added

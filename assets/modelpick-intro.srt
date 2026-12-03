@@ -1,95 +1,60 @@
 1
-00:00:00,000 --> 00:00:02,820
+00:00:00,000 --> 00:00:02,645
 Your agent can build almost anything.
 
 2
-00:00:02,820 --> 00:00:05,440
-But it still picks one model for everything.
+00:00:03,765 --> 00:00:06,688
+But it still sends every step through one model.
 
 3
-00:00:07,810 --> 00:00:11,310
-A frontier model to classify a support ticket,
+00:00:07,758 --> 00:00:14,073
+A frontier model to classify a ticket. To draft a caption. To make a barrel prop.
 
 4
-00:00:11,310 --> 00:00:14,400
-to generate a barrel prop, to draft a thumbnail.
+00:00:15,043 --> 00:00:18,520
+Most of that spend never needed a frontier model.
 
 5
-00:00:14,400 --> 00:00:16,890
-Most of that spend is wasted.
+00:00:19,690 --> 00:00:25,727
+ModelPick asks a different question at every node. Which model actually solves this one?
 
 6
-00:00:18,090 --> 00:00:21,600
-This is ModelPick. A decision layer that picks the best value
+00:00:26,647 --> 00:00:29,954
+Not the cheapest. The cheapest that still solves it.
 
 7
-00:00:21,600 --> 00:00:23,270
-at every node.
+00:00:30,924 --> 00:00:36,001
+Cost per solved task. Unit price, times the attempts it really takes.
 
 8
-00:00:23,490 --> 00:00:26,200
-Not the cheapest — the best price-performance,
+00:00:37,021 --> 00:00:41,203
+Forty two models. Five modalities. Twenty task nodes.
 
 9
-00:00:26,200 --> 00:00:29,350
-and prices it in cost per solved task.
+00:00:42,223 --> 00:00:47,215
+Constraints come first. Text in the image. Rigging. A thirty second take.
 
 10
-00:00:30,150 --> 00:00:35,800
-Inside Claude Code, ask for a game-ready 3D asset. ModelPick
+00:00:48,235 --> 00:00:51,307
+Then the price. Then the key, and the endpoint.
 
 11
-00:00:35,800 --> 00:00:40,000
-compares Tripo, Hunyuan, and Meshy, applies the constraints,
+00:00:52,377 --> 00:00:59,801
+For a launch video, it plans the whole pipeline. Five models, one budget, before a single frame renders.
 
 12
-00:00:40,000 --> 00:00:43,210
-and returns one recommendation with the real cost.
+00:01:00,871 --> 00:01:04,135
+Every number is dated, and says where it came from.
 
 13
-00:00:44,710 --> 00:00:46,930
-Twenty-one cents per usable asset.
+00:01:05,155 --> 00:01:07,544
+Where a score is a guess, it says so.
 
 14
-00:00:47,670 --> 00:00:51,050
-For a launch video, it plans the whole pipeline.
+00:01:08,564 --> 00:01:11,935
+That is the difference between a router and a price list.
 
 15
-00:00:51,050 --> 00:00:54,170
-Script, keyframes, clips, voice, music.
+00:01:13,055 --> 00:01:15,977
+ModelPick. Pick the model. Show the price.
 
-16
-00:00:54,170 --> 00:00:58,130
-Five models, one budget, before a single frame renders.
-
-17
-00:01:00,580 --> 00:01:03,500
-One command installs it into Codex, Cursor,
-
-18
-00:01:03,500 --> 00:01:06,100
-DeepSeek Harness, or Copilot.
-
-19
-00:01:06,100 --> 00:01:09,600
-A CLI, an MCP server, and a skill.
-
-20
-00:01:09,600 --> 00:01:11,780
-No gateway. No keys stored.
-
-21
-00:01:13,540 --> 00:01:18,360
-Every price has a source. Every decision is benchmarked.
-
-22
-00:01:18,360 --> 00:01:22,340
-And the entire catalog is a JSON file you can change.
-
-23
-00:01:23,620 --> 00:01:28,120
-ModelPick. Stop paying frontier prices for non-frontier work.
-
-24
-00:01:28,540 --> 00:01:31,180
-Open source. MIT. On GitHub.

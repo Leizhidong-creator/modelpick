@@ -30,7 +30,7 @@ test('site agent commands are usable and global by default', () => {
 });
 
 test('README has the same four-step path', () => {
-  assert.match(readme, /## Start here/);
+  assert.match(readme, /## Install/);
   assert.match(readme, /modelpick keys --ui/);
   assert.match(readme, /modelpick setup claude-code --global --write/);
   assert.match(readme, /modelpick run/);
