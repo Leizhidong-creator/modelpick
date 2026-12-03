@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
   "kind": "model-applicability",
-  "generatedAt": "2026-11-19T11:04:12.052Z",
-  "catalog": "2026.11.19",
+  "generatedAt": "2026-12-03T03:56:24.719Z",
+  "catalog": "2026.12.03",
   "totals": {
-    "models": 40,
+    "models": 42,
     "tasks": 20,
-    "neverTop3": 15,
-    "neverTop1": 29,
+    "neverTop3": 17,
+    "neverTop1": 31,
     "tasksWithoutTop1": 0,
     "tasksUnderTwo": 0
   },
@@ -655,6 +655,28 @@
       "qualityForBestTask": 84
     },
     {
+      "slug": "seedance-2.5",
+      "name": "Seedance 2.5",
+      "provider": "fal.ai (ByteDance)",
+      "modality": "video",
+      "openWeights": false,
+      "eligible": [
+        "video-gen"
+      ],
+      "top1": [],
+      "top3": [
+        "video-gen"
+      ],
+      "bestTask": "video-gen",
+      "bestScore": 64.8,
+      "bestQuality": 93,
+      "bestCost": 2.57312,
+      "eligibleCount": 1,
+      "top1Count": 0,
+      "top3Count": 1,
+      "qualityForBestTask": 93
+    },
+    {
       "slug": "trellis-2",
       "name": "TRELLIS 2",
       "provider": "fal.ai (Microsoft Research)",
@@ -675,28 +697,6 @@
       "top1Count": 0,
       "top3Count": 1,
       "qualityForBestTask": 82
-    },
-    {
-      "slug": "veo-3.1",
-      "name": "Veo 3.1",
-      "provider": "Google Vertex AI",
-      "modality": "video",
-      "openWeights": false,
-      "eligible": [
-        "video-gen"
-      ],
-      "top1": [],
-      "top3": [
-        "video-gen"
-      ],
-      "bestTask": "video-gen",
-      "bestScore": 67.5,
-      "bestQuality": 95,
-      "bestCost": 2.122,
-      "eligibleCount": 1,
-      "top1Count": 0,
-      "top3Count": 1,
-      "qualityForBestTask": 95
     },
     {
       "slug": "claude-fable-5.2",
@@ -951,6 +951,27 @@
       "qualityForBestTask": 63.46
     },
     {
+      "slug": "step-5",
+      "name": "Step 5",
+      "provider": "StepFun",
+      "modality": "text",
+      "openWeights": false,
+      "eligible": [
+        "extraction",
+        "classification"
+      ],
+      "top1": [],
+      "top3": [],
+      "bestTask": "extraction",
+      "bestScore": 40.1,
+      "bestQuality": 65,
+      "bestCost": 0.058053,
+      "eligibleCount": 2,
+      "top1Count": 0,
+      "top3Count": 0,
+      "qualityForBestTask": 65
+    },
+    {
       "slug": "glm-5.3-flash",
       "name": "GLM-5.3-Flash",
       "provider": "Z.ai",
@@ -1011,9 +1032,9 @@
       "qualityForBestTask": 67.59
     },
     {
-      "slug": "seedance-2.5",
-      "name": "Seedance 2.5",
-      "provider": "fal.ai (ByteDance)",
+      "slug": "veo-3.1",
+      "name": "Veo 3.1",
+      "provider": "Google Vertex AI",
       "modality": "video",
       "openWeights": false,
       "eligible": [
@@ -1022,13 +1043,33 @@
       "top1": [],
       "top3": [],
       "bestTask": "video-gen",
-      "bestScore": 64.8,
-      "bestQuality": 93,
-      "bestCost": 2.57312,
+      "bestScore": 63.6,
+      "bestQuality": 89,
+      "bestCost": 2.29,
       "eligibleCount": 1,
       "top1Count": 0,
       "top3Count": 0,
-      "qualityForBestTask": 93
+      "qualityForBestTask": 89
+    },
+    {
+      "slug": "glm-5.4",
+      "name": "GLM-5.4",
+      "provider": "Z.ai",
+      "modality": "text",
+      "openWeights": true,
+      "eligible": [
+        "classification"
+      ],
+      "top1": [],
+      "top3": [],
+      "bestTask": "classification",
+      "bestScore": 29.6,
+      "bestQuality": 61,
+      "bestCost": 0.010617,
+      "eligibleCount": 1,
+      "top1Count": 0,
+      "top3Count": 0,
+      "qualityForBestTask": 61
     }
   ],
   "tasks": [
@@ -1171,7 +1212,7 @@
       "task": "extraction",
       "label": "Structured extraction",
       "modality": "text",
-      "eligible": 20,
+      "eligible": 21,
       "top1": "claude-haiku-5.5",
       "top1Quality": 62.41,
       "top1Cost": 0.006569,
@@ -1186,7 +1227,7 @@
       "task": "classification",
       "label": "Classification & tagging",
       "modality": "text",
-      "eligible": 22,
+      "eligible": 24,
       "top1": "claude-haiku-5.5",
       "top1Quality": 70.91,
       "top1Cost": 0.0008,
@@ -1265,11 +1306,11 @@
       "top1": "veo-3.1-fast",
       "top1Quality": 86,
       "top1Cost": 0.596,
-      "bestQuality": 95,
+      "bestQuality": 94,
       "top3": [
         "veo-3.1-fast",
         "kling-4.0",
-        "veo-3.1"
+        "seedance-2.5"
       ]
     },
     {
@@ -1343,10 +1384,12 @@
       "grok-4.6",
       "nano-banana-pro",
       "qwen3.8-max",
+      "step-5",
       "glm-5.3-flash",
       "hunyuan3d-3.1-pro",
       "minimax-m3.1-flash",
-      "seedance-2.5"
+      "veo-3.1",
+      "glm-5.4"
     ],
     "neverTop1": [
       "claude-sonnet-5.5",
@@ -1361,8 +1404,8 @@
       "kling-4.0",
       "meshy-7.1",
       "minimax-music-3",
+      "seedance-2.5",
       "trellis-2",
-      "veo-3.1",
       "claude-fable-5.2",
       "gemini-4-argon",
       "kimi-k3.1-pro",
@@ -1374,10 +1417,12 @@
       "grok-4.6",
       "nano-banana-pro",
       "qwen3.8-max",
+      "step-5",
       "glm-5.3-flash",
       "hunyuan3d-3.1-pro",
       "minimax-m3.1-flash",
-      "seedance-2.5"
+      "veo-3.1",
+      "glm-5.4"
     ],
     "tasksWithoutTop1": [],
     "tasksUnderTwo": []

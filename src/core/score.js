@@ -68,8 +68,11 @@ export function qualityFor(model, task) {
     weighted += value * weight;
     total += weight;
   }
-  if (!total) return model.quality?.overall ?? 0;
-  return round(weighted / total, 2);
+  const raw = total ? weighted / total : (model.quality?.overall ?? 0);
+  // An unmeasured prior is discounted so it cannot outrank a measured model on
+  // the strength of a number nobody has tested. The discount is policy, not code.
+  const penalty = model?.tags?.includes('estimated-quality') ? (loadPolicy().confidence?.estimatedQualityPenalty ?? 0) : 0;
+  return round(Math.max(0, raw - penalty), 2);
 }
 
 export function workloadFor(task, overrides = {}) {

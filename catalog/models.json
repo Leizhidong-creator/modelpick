@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026.11.19",
-  "updatedAt": "2026-11-19T00:00:00Z",
+  "catalogVersion": "2026.12.03",
+  "updatedAt": "2026-12-03T00:00:00Z",
   "currency": "USD",
   "disclaimer": "Prices and model IDs are a snapshot. Provider prices change; run `modelpick update` or check the linked source before committing budget.",
   "models": [
@@ -148,7 +148,7 @@
         "openrouter": "anthropic/claude-haiku-5-5",
         "openrouterModel": "anthropic/claude-haiku-5-5"
       },
-      "notes": "CursorBench 48.4 at $0.10/$0.50 \u2014 exceptional agentic value.",
+      "notes": "CursorBench 48.4 at $0.10/$0.50 — exceptional agentic value.",
       "sources": [
         {
           "name": "models.dev",
@@ -461,7 +461,7 @@
         "openrouter": "deepseek/deepseek-flash",
         "openrouterModel": "deepseek/deepseek-flash"
       },
-      "notes": "CursorBench 47.7 \u2014 near Sonnet 5.5 agentic coding at ~1/13 the price; 1M context.",
+      "notes": "CursorBench 47.7 — near Sonnet 5.5 agentic coding at ~1/13 the price; 1M context.",
       "sources": [
         {
           "name": "models.dev",
@@ -1067,7 +1067,7 @@
         "apiModel": "gpt-image-2.6-sunburst",
         "apiModelNote": "Sunburst is the quality tier; Flare is the faster sibling at the same token rates."
       },
-      "notes": "Token-priced; ~$0.053 at medium 1024\u00b2 and $0.211 at high. Strong edit consistency and prompt adherence; no 4K SKU.",
+      "notes": "Token-priced; ~$0.053 at medium 1024² and $0.211 at high. Strong edit consistency and prompt adherence; no 4K SKU.",
       "sources": [
         {
           "name": "Lumenfall",
@@ -1508,7 +1508,7 @@
         "openrouter": "openai/gpt-6.2-sol",
         "openrouterModel": "openai/gpt-6.2-sol"
       },
-      "notes": "BenchLM overall 84.79 at $2/$10 \u2014 the value frontier.",
+      "notes": "BenchLM overall 84.79 at $2/$10 — the value frontier.",
       "sources": [
         {
           "name": "models.dev",
@@ -1885,7 +1885,7 @@
       },
       "access": {
         "apiModel": "kling/v4/text-to-video",
-        "apiModelNote": "fal endpoint; resolution defaults to 1080p \u2014 set 720p explicitly to halve cost."
+        "apiModelNote": "fal endpoint; resolution defaults to 1080p — set 720p explicitly to halve cost."
       },
       "notes": "Native 30s takes, multi-keyframe control, strong motion. No audio and no 4K on this endpoint; lips are not synced.",
       "sources": [
@@ -1941,7 +1941,7 @@
       "access": {
         "apiModel": "lyria-3.5"
       },
-      "notes": "$0.08 per full song \u2014 the cheapest production music option in the catalog.",
+      "notes": "$0.08 per full song — the cheapest production music option in the catalog.",
       "sources": [
         {
           "name": "BenchLM media pricing",
@@ -2653,16 +2653,16 @@
         "confidence": "verified",
         "variants": [
           {
-            "label": "text \u00b7 standard",
+            "label": "text · standard",
             "amount": 0.2,
             "default": true
           },
           {
-            "label": "text \u00b7 untextured",
+            "label": "text · untextured",
             "amount": 0.1
           },
           {
-            "label": "image \u00b7 standard",
+            "label": "image · standard",
             "amount": 0.3
           },
           {
@@ -2777,7 +2777,7 @@
       },
       "access": {
         "apiModel": "veo-3.1-generate-001",
-        "apiModelNote": "Vertex only \u2014 Veo is no longer served by the Gemini API."
+        "apiModelNote": "Vertex only — Veo is no longer served by the Gemini API."
       },
       "notes": "Native audio/dialogue and 4K remain differentiators, but Artificial Analysis T2V ranked Veo 3.1 #26 (963 Elo), below Seedance 2.5 (#4, 1156) and Kling 3.0 (#22, 1000). Use it for audio/dialogue, not as the default hero video.",
       "sources": [
@@ -2860,7 +2860,7 @@
         "apiModel": "veo-3.1-fast-generate-001",
         "apiModelNote": "Vertex only."
       },
-      "notes": "Same family, 4\u00d7 cheaper than Veo 3.1 at 720p. The right default for iterating before a hero render.",
+      "notes": "Same family, 4× cheaper than Veo 3.1 at 720p. The right default for iterating before a hero render.",
       "sources": [
         {
           "name": "BenchLM media pricing",
@@ -2967,12 +2967,169 @@
       "access": {
         "apiModel": "voxtral-mini-tts-3-0"
       },
-      "notes": "$13 per 1M characters (~$0.013/1K) \u2014 6\u00d7 cheaper than Eleven v4 with solid quality.",
+      "notes": "$13 per 1M characters (~$0.013/1K) — 6× cheaper than Eleven v4 with solid quality.",
       "sources": [
         {
           "name": "BenchLM media pricing",
           "url": "https://benchlm.ai/media-pricing",
           "readAt": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "stepfun/step-5",
+      "slug": "step-5",
+      "name": "Step 5",
+      "provider": {
+        "id": "stepfun",
+        "name": "StepFun",
+        "env": [
+          "STEPFUN_API_KEY"
+        ],
+        "keysUrl": "https://platform.stepfun.com/interface-key",
+        "docsUrl": "https://platform.stepfun.com/docs",
+        "sdk": "npm i openai"
+      },
+      "modality": "text",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "pricing": {
+        "unit": "mtok",
+        "input": 1.05043,
+        "output": 3.00124,
+        "cachedInput": 0.10504,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "confidence": "verified"
+      },
+      "quality": {
+        "overall": 70,
+        "coding": 68,
+        "codingAgent": 70,
+        "reasoning": 76,
+        "longContext": 84,
+        "writing": 72,
+        "multimodal": 60,
+        "cheapWork": 66
+      },
+      "speed": {
+        "outputTps": 75,
+        "ttftMs": 900
+      },
+      "tags": [
+        "estimated-quality",
+        "long-context"
+      ],
+      "openWeights": false,
+      "releaseDate": "2026-12-01",
+      "knowledge": null,
+      "capabilities": {
+        "tools": true,
+        "reasoning": true,
+        "vision": false,
+        "audioInput": false,
+        "videoInput": false,
+        "pdf": true,
+        "structuredOutput": true,
+        "promptCache": true,
+        "openWeights": false
+      },
+      "access": {
+        "apiModel": "step-5",
+        "openrouter": "stepfun/step-5",
+        "openrouterModel": "stepfun/step-5"
+      },
+      "notes": "Price from the official stepfun provider row on models.dev (read 2026-12-03). No public benchmark score yet: quality is a labelled prior set at or below the closest measured peer (Kimi K3.1 Pro), and discounted by policy.confidence.estimatedQualityPenalty.",
+      "sources": [
+        {
+          "name": "models.dev",
+          "url": "https://models.dev/api.json",
+          "readAt": "2026-12-03"
+        },
+        {
+          "name": "StepFun pricing",
+          "url": "https://platform.stepfun.com/docs/pricing",
+          "readAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "zai/glm-5.4",
+      "slug": "glm-5.4",
+      "name": "GLM-5.4",
+      "provider": {
+        "id": "zai",
+        "name": "Z.ai",
+        "env": [
+          "ZAI_API_KEY",
+          "ZHIPU_API_KEY"
+        ],
+        "keysUrl": "https://z.ai/manage-apikey/apikey-list",
+        "docsUrl": "https://docs.z.ai",
+        "sdk": "npm i openai"
+      },
+      "modality": "text",
+      "contextWindow": 1000000,
+      "maxOutput": 131072,
+      "pricing": {
+        "unit": "mtok",
+        "input": 1.19516,
+        "output": 4.18306,
+        "cachedInput": 0.29879,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "confidence": "verified"
+      },
+      "quality": {
+        "overall": 62,
+        "coding": 62,
+        "codingAgent": 67,
+        "reasoning": 70,
+        "longContext": 82,
+        "writing": 73,
+        "multimodal": 74,
+        "cheapWork": 74
+      },
+      "speed": {
+        "outputTps": 80,
+        "ttftMs": 900
+      },
+      "tags": [
+        "open-weights",
+        "long-context",
+        "value",
+        "estimated-quality"
+      ],
+      "openWeights": true,
+      "releaseDate": "2026-11-23",
+      "knowledge": null,
+      "capabilities": {
+        "tools": true,
+        "reasoning": true,
+        "vision": true,
+        "audioInput": false,
+        "videoInput": false,
+        "pdf": true,
+        "structuredOutput": true,
+        "promptCache": true,
+        "openWeights": true
+      },
+      "access": {
+        "apiModel": "glm-5.4",
+        "openrouter": "zai/glm-5.4",
+        "openrouterModel": "zai/glm-5.4"
+      },
+      "notes": "Price from the official zhipuai provider row on models.dev (read 2026-12-03). 1M context, multimodal input. No public benchmark score yet: quality is a labelled prior a few points above its measured predecessor GLM-5.3, and discounted by policy.confidence.estimatedQualityPenalty.",
+      "sources": [
+        {
+          "name": "models.dev",
+          "url": "https://models.dev/api.json",
+          "readAt": "2026-12-03"
+        },
+        {
+          "name": "Z.ai pricing",
+          "url": "https://docs.z.ai/guides/overview/pricing",
+          "readAt": "2026-12-03"
         }
       ]
     }

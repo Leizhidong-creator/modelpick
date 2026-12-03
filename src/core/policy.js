@@ -16,7 +16,7 @@ const DEFAULTS = {
   },
   anchors: { costPresetMultiplier: 0.5, qualityPresetMultiplier: 2, minCostMultiple: 2.5 },
   value: { qualityTolerance: 8 },
-  confidence: { highTags: ['frontier', 'benchmarked'], default: 'medium' }
+  confidence: { highTags: ['frontier', 'benchmarked'], default: 'medium', estimatedQualityPenalty: 6 }
 };
 
 let cached = null;
@@ -67,6 +67,8 @@ export function validatePolicy(policy) {
   if (!(retry.failureMultiplier > 0)) throw new Error('policy.retry.failureMultiplier must be positive');
   const tolerance = policy.value?.qualityTolerance;
   if (!(tolerance >= 0 && tolerance <= 20)) throw new Error('policy.value.qualityTolerance must be between 0 and 20');
+  const penalty = policy.confidence?.estimatedQualityPenalty ?? 0;
+  if (!(penalty >= 0 && penalty <= 30)) throw new Error('policy.confidence.estimatedQualityPenalty must be between 0 and 30');
   return policy;
 }
 

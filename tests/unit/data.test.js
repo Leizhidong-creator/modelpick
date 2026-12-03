@@ -8,7 +8,9 @@ import { loadCatalog } from '../../src/core/catalog.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const catalog = loadCatalog();
-const TODAY = new Date('2026-11-19T23:59:59Z');
+// A snapshot cannot contain a model released after the snapshot was taken, so the
+// bound is the catalog's own publish date rather than a hand-maintained constant.
+const TODAY = new Date(catalog.updatedAt ?? '2026-11-19T23:59:59Z');
 
 test('every model has a positive price and a source', () => {
   for (const model of catalog.models) {
@@ -80,5 +82,14 @@ test('catalog checksums match the shipped manifest', () => {
   for (const [file, expected] of Object.entries(manifest.files)) {
     const actual = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, file))).digest('hex');
     assert.equal(actual, expected, `${file} changed; run node scripts/checksums.js`);
+  }
+});
+
+test('an unmeasured prior never claims high confidence', () => {
+  for (const model of catalog.models) {
+    if (!model.tags?.includes('estimated-quality')) continue;
+    for (const tag of ['frontier', 'benchmarked']) {
+      assert.ok(!model.tags.includes(tag), `${model.slug} is estimated-quality but tagged ${tag}`);
+    }
   }
 });
