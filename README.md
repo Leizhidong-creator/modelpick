@@ -20,6 +20,10 @@ Coding, image, video, 3D and audio. One CLI, one MCP server, every agent.</p>
 
 ---
 
+> **New in 0.3** — catalog `2026.12.03`: **Step 5** (StepFun) and **GLM-5.4** (Z.ai), priced from the providers' own rows. `modelpick update` now prints what changed — added, removed, re-priced — instead of only a version number. Models without a measured score are tagged and discounted, so a hand-written prior cannot outrank a tested model. [How the catalog is kept current →](docs/UPDATING.md)
+
+---
+
 ## The expensive default
 
 An agent that can write code, call tools and ship a feature usually routes every step through one frontier model. Classifying a support ticket costs the same as designing an architecture. Generating a barrel prop costs the same as writing the launch copy.
@@ -233,6 +237,8 @@ modelpick models --modality image --provider fal
 modelpick show tripo-h3-1                          # endpoint, auth, curl, evidence
 modelpick run "fix this bug" --task coding-agent    # execute with a local key
 modelpick run "hello" --local                       # Ollama, no key
+modelpick update --check                            # what changed, without writing
+modelpick update                                    # fetch, validate, cache the newer snapshot
 modelpick doctor                                    # install, keys, freshness
 modelpick verify                                    # receipt with hashes
 ```
@@ -263,4 +269,4 @@ Contributions: corrections to a price or model id are the most valuable, and the
 
 ---
 
-<p align="center"><sub>MIT © 2026 Lei Zhidong · catalog 2026.11.19 · 40 models · 20 nodes · 5 modalities</sub></p>
+<p align="center"><sub>MIT © 2026 Lei Zhidong · catalog 2026.12.03 · 42 models · 20 nodes · 5 modalities</sub></p>

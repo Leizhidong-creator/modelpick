@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=0.2.3" />
+  <link rel="stylesheet" href="styles.css?v=0.3.0" />
 </head>
 <body class="notranslate">
   <nav class="nav">
@@ -47,7 +47,7 @@
   <header class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow"><span class="dot"></span> v0.2.3 · catalog 2026.11.19 · MIT</div>
+        <div class="eyebrow"><span class="dot"></span> v0.3.0 · catalog 2026.12.03 · MIT</div>
         <h1>One model for<br />everything is the<br /><span class="accent">expensive</span> default.</h1>
         <p class="lede">Your agent writes code, calls tools, and ships features — then routes every task through the same frontier model. ModelPick picks a model <strong>per node</strong>, prices it per solved task, and hands back the key.</p>
         <div class="install">
@@ -64,7 +64,7 @@
         <div class="hero-meta">
           <span><i></i> zero dependencies</span>
           <span><i></i> no key needed to decide</span>
-          <span><i></i> 40 models · 20 nodes</span>
+          <span><i></i> 42 models · 20 nodes</span>
         </div>
       </div>
 
@@ -96,12 +96,54 @@ cost      <span class="cy">$0.21</span> / usable asset
 
   <div class="strip">
     <div class="wrap strip-inner">
-      <div class="stat"><b>40</b><span>models · 18 providers</span></div>
+      <div class="stat"><b>42</b><span>models · 19 providers</span></div>
       <div class="stat"><b>20</b><span>task nodes · 5 modalities</span></div>
       <div class="stat"><b>0</b><span>runtime dependencies</span></div>
       <div class="stat"><b>1.1ms</b><span>p95 decision latency</span></div>
     </div>
   </div>
+
+  <section class="showreel" id="video">
+    <div class="wrap">
+      <a class="reel" href="assets/modelpick-intro.mp4" aria-label="Watch the 93-second ModelPick intro">
+        <img src="assets/modelpick-intro-thumb.png" alt="ModelPick intro video: the problem, the 3D decision, and the evidence" />
+        <span class="reel-play"><span class="reel-tri"></span></span>
+        <span class="reel-meta"><b>93 seconds</b> · watch the decision, not a feature list</span>
+      </a>
+      <div class="reel-bar">
+        <span class="reel-chip">English voiceover</span>
+        <span class="reel-chip">English + 中文字幕</span>
+        <span class="reel-chip">no signup</span>
+        <a class="reel-link" href="assets/modelpick-intro.bilingual.srt">Download the bilingual SRT →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="newband" id="new">
+    <div class="wrap newband-inner">
+      <div class="newband-label">
+        <span class="kicker">New in 0.3</span>
+        <p>Catalog 2026.12.03 — freshly priced, with the source and read date on every row.</p>
+      </div>
+      <div class="newband-items">
+        <a class="newitem" href="https://platform.stepfun.com/docs/pricing">
+          <span class="newtag">Added</span>
+          <b>Step 5</b>
+          <span class="newmeta">StepFun · $1.05 / $3.00 per Mtok · 1M context</span>
+        </a>
+        <a class="newitem" href="https://docs.z.ai/guides/overview/pricing">
+          <span class="newtag">Added</span>
+          <b>GLM-5.4</b>
+          <span class="newmeta">Z.ai · $1.20 / $4.18 per Mtok · 1M context, multimodal</span>
+        </a>
+        <a class="newitem" href="https://github.com/Leizhidong-creator/modelpick/blob/main/docs/UPDATING.md">
+          <span class="newtag alt">Changed</span>
+          <b>Update now shows a diff</b>
+          <span class="newmeta">added · removed · re-priced, not just a version number</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <main>
     <section id="why">
@@ -375,7 +417,7 @@ plans.json    multi-step workflows
 
   <footer>
     <div class="wrap footer-grid">
-      <div>ModelPick v0.2.3 · MIT © 2026 Lei Zhidong · catalog 2026.11.19</div>
+      <div>ModelPick v0.3.0 · MIT © 2026 Lei Zhidong · catalog 2026.12.03</div>
       <div class="footer-links">
         <a href="https://github.com/Leizhidong-creator/modelpick">GitHub</a>
         <a href="https://github.com/Leizhidong-creator/modelpick/blob/main/docs/DATA.md">Data</a>
@@ -386,6 +428,6 @@ plans.json    multi-step workflows
     </div>
   </footer>
 
-  <script src="app.js?v=0.2.3"></script>
+  <script src="app.js?v=0.3.0"></script>
 </body>
 </html>

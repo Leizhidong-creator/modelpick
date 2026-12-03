@@ -2,6 +2,21 @@
 
 All notable changes to ModelPick are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
+## [0.3.0] — 2026-12-03
+
+### Added
+
+- **Step 5** (StepFun, released 2026-12-01) and **GLM-5.4** (Z.ai, released 2026-11-23). Prices come from each provider's own row; both are tagged `estimated-quality` until a public benchmark exists. Catalog is now `2026.12.03`, 42 models.
+- **`modelpick update` shows a diff.** Added, removed, and re-priced models are listed, in both human and `--json` output.
+- **`docs/UPDATING.md`** — the runbook for adding a model and the rules for pricing and quality evidence.
+- **The intro video is back on the site**, as a full-width poster directly under the hero, with a "New in 0.3" band.
+
+### Changed
+
+- **Unmeasured priors are discounted.** Models tagged `estimated-quality` lose `policy.confidence.estimatedQualityPenalty` points (default 6). Adding Step 5 at a hand-written prior had dropped the decision benchmark to 97%, because an untested model was winning cost-mode picks over tested ones. The benchmark is back at 100% because of this rule — stated here so it is not mistaken for independent validation.
+- A data test forbids an `estimated-quality` model from carrying a high-confidence tag.
+- `run_model` returns `costSource` (`provider` or `catalog`).
+
 ## [0.2.3] — 2026-12-03
 
 ### Fixed — money and keys
